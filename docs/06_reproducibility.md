@@ -47,3 +47,17 @@ Once Milestones 2–6 are implemented, create the minimal CPU example and a GPU 
 ## Test discipline
 
 Start with known analytic controls; compare reference/autograd implementations and numerical tolerances; add edge cases, shape, dtype and device coverage. Use appropriate finite-difference step sizes and monitor cancellation. Optimize after correctness is established.
+
+## E01 analytical signatures
+
+The isolated E01 experiment is run from the repository root with:
+
+```bash
+python -m pytest tests/test_e01_analytical_signatures.py
+python experiments/synthetic/e01_analytical_signatures.py
+```
+
+It uses deterministic seeds 0 through 4 and CPU `torch.float64`. The sweep
+table, metadata and generated figures are stored in the repository's `results/`
+tree; protocol, interpretation and limitations are documented in
+`experiments/synthetic/e01_report.md`.
