@@ -16,8 +16,10 @@ included. The predictions below are fixed before executing the sweep:
 4. The `M_n-1` signal weakens as `q` approaches 1.
 5. Functional reconstruction can remain accurate while individual
    amplitudes or modes are inaccurate.
-6. Signatures plus `s_0,s_1` cannot introduce information absent from those
-   same derivative observations.
+6. Deterministic signatures are transformations of the same observed
+   derivative information; they do not add independent information. Their
+   practical value depends on whether the transformed representation makes
+   fitting or structural comparison easier.
 
 The favorable-region thresholds are also fixed before execution:
 relative interpolation function error `<= 1e-2`; relative mode error

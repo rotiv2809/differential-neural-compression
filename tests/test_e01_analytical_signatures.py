@@ -13,13 +13,9 @@ from experiments.synthetic.e01_analytical_signatures import (
 def test_hankel_determinant_identity_for_general_derivative_sequence():
     s = torch.tensor([2.0, -3.0, 5.0, 7.0], dtype=torch.float64)
     for n in range(2):
-        matrix = torch.tensor(
-            [[s[n], s[n + 1]], [s[n + 1], s[n + 2]]], dtype=s.dtype
-        )
+        matrix = torch.tensor([[s[n], s[n + 1]], [s[n + 1], s[n + 2]]], dtype=s.dtype)
         m = s[n] * s[n + 2] / s[n + 1] ** 2
-        torch.testing.assert_close(
-            m - 1, torch.linalg.det(matrix) / s[n + 1] ** 2
-        )
+        torch.testing.assert_close(m - 1, torch.linalg.det(matrix) / s[n + 1] ** 2)
 
 
 def test_pure_exponential_has_unit_signature():
@@ -35,9 +31,11 @@ def test_pure_exponential_has_unit_signature():
 def test_positive_exponential_mixture_signature_and_determinant(q, amplitude_ratio):
     s = exponential_mixture(q, amplitude_ratio, order=6)
     for n in range(5):
-        expected_m = 1.0 + (
-            (1.0 - q) ** 2 * amplitude_ratio * q**n
-        ) / (1.0 + q * amplitude_ratio * q**n) ** 2
+        expected_m = (
+            1.0
+            + ((1.0 - q) ** 2 * amplitude_ratio * q**n)
+            / (1.0 + q * amplitude_ratio * q**n) ** 2
+        )
         observed_m = s[n] * s[n + 2] / s[n + 1] ** 2
         torch.testing.assert_close(
             observed_m, torch.tensor(expected_m, dtype=torch.float64)
@@ -55,11 +53,7 @@ def test_rational_signature_prediction(lam):
         [math.factorial(n) * lam**n for n in range(8)], dtype=torch.float64
     )
     for n in range(6):
-        m = (
-            derivatives[n]
-            * derivatives[n + 2]
-            / derivatives[n + 1] ** 2
-        )
+        m = derivatives[n] * derivatives[n + 2] / derivatives[n + 1] ** 2
         assert m.item() == pytest.approx(1.0 + 1.0 / (n + 1))
 
 
@@ -67,18 +61,11 @@ def test_rational_signature_prediction(lam):
 def test_logarithm_signature_prediction(lam):
     derivatives = torch.tensor(
         [0.0]
-        + [
-            (-1.0) ** (n - 1) * math.factorial(n - 1) * lam**n
-            for n in range(1, 9)
-        ],
+        + [(-1.0) ** (n - 1) * math.factorial(n - 1) * lam**n for n in range(1, 9)],
         dtype=torch.float64,
     )
     for n in range(1, 7):
-        m = (
-            derivatives[n]
-            * derivatives[n + 2]
-            / derivatives[n + 1] ** 2
-        )
+        m = derivatives[n] * derivatives[n + 2] / derivatives[n + 1] ** 2
         assert m.item() == pytest.approx(1.0 + 1.0 / n)
 
 
@@ -98,9 +85,7 @@ def test_exact_and_near_zero_signature_denominators_are_not_regularized():
 def test_opposite_sign_exponentials_create_zero_and_sign_change():
     q = 0.5
     amplitude_b = -4.0
-    s = torch.tensor(
-        [1.0 + amplitude_b * q**n for n in range(5)], dtype=torch.float64
-    )
+    s = torch.tensor([1.0 + amplitude_b * q**n for n in range(5)], dtype=torch.float64)
     assert s[2].item() == 0.0
     assert s[3].item() > 0.0
     assert signature_value(s, 1) == (None, "exact_zero")

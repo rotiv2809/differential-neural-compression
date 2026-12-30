@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this research repository, please cite it and its underlying references."
-title: "Differential Neural Compression: An Exploratory Research Log"
+title: "Differential Signatures and Shared Functional Reconstruction: A Controlled Experimental Study"
 type: software
 authors:
   - given-names: "Vítor Prata"

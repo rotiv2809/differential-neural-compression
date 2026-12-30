@@ -2,7 +2,6 @@ import math
 
 import torch
 
-
 # Activation functions and their analytic derivatives.
 
 
@@ -23,8 +22,8 @@ def gelu_prime(x: torch.Tensor) -> torch.Tensor:
 
 
 def gelu_second(x: torch.Tensor) -> torch.Tensor:
-    return (2-x**2)*normal_pdf(x)
+    return (2 - x**2) * normal_pdf(x)
 
 
 def gelu_third(x: torch.Tensor) -> torch.Tensor:
-    return (x**3 - 4*x)*normal_pdf(x)
+    return (x**3 - 4 * x) * normal_pdf(x)

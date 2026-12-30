@@ -1,0 +1,1198 @@
+{
+  "calibration_grid": [
+    -0.5,
+    -0.4583333333333333,
+    -0.4166666666666667,
+    -0.375,
+    -0.33333333333333337,
+    -0.2916666666666667,
+    -0.25,
+    -0.20833333333333337,
+    -0.16666666666666669,
+    -0.125,
+    -0.08333333333333337,
+    -0.041666666666666685,
+    0.0,
+    0.04166666666666663,
+    0.08333333333333326,
+    0.125,
+    0.16666666666666663,
+    0.20833333333333326,
+    0.25,
+    0.29166666666666663,
+    0.33333333333333326,
+    0.375,
+    0.41666666666666663,
+    0.45833333333333326,
+    0.5
+  ],
+  "case_count": 540,
+  "cpu_only": true,
+  "dictionary": [
+    {
+      "atom_id": "exponential:-1",
+      "family": "exponential",
+      "parameters": [
+        -1.0
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.975",
+      "family": "exponential",
+      "parameters": [
+        -0.975
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.95",
+      "family": "exponential",
+      "parameters": [
+        -0.95
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.925",
+      "family": "exponential",
+      "parameters": [
+        -0.925
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.9",
+      "family": "exponential",
+      "parameters": [
+        -0.9
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.875",
+      "family": "exponential",
+      "parameters": [
+        -0.875
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.85",
+      "family": "exponential",
+      "parameters": [
+        -0.85
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.825",
+      "family": "exponential",
+      "parameters": [
+        -0.825
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.8",
+      "family": "exponential",
+      "parameters": [
+        -0.8
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.775",
+      "family": "exponential",
+      "parameters": [
+        -0.775
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.75",
+      "family": "exponential",
+      "parameters": [
+        -0.75
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.725",
+      "family": "exponential",
+      "parameters": [
+        -0.725
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.7",
+      "family": "exponential",
+      "parameters": [
+        -0.7
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.675",
+      "family": "exponential",
+      "parameters": [
+        -0.675
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.65",
+      "family": "exponential",
+      "parameters": [
+        -0.65
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.625",
+      "family": "exponential",
+      "parameters": [
+        -0.625
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.6",
+      "family": "exponential",
+      "parameters": [
+        -0.6
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.575",
+      "family": "exponential",
+      "parameters": [
+        -0.575
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.55",
+      "family": "exponential",
+      "parameters": [
+        -0.55
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.525",
+      "family": "exponential",
+      "parameters": [
+        -0.525
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.5",
+      "family": "exponential",
+      "parameters": [
+        -0.5
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.475",
+      "family": "exponential",
+      "parameters": [
+        -0.475
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.45",
+      "family": "exponential",
+      "parameters": [
+        -0.45
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.425",
+      "family": "exponential",
+      "parameters": [
+        -0.425
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.4",
+      "family": "exponential",
+      "parameters": [
+        -0.4
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.375",
+      "family": "exponential",
+      "parameters": [
+        -0.375
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.35",
+      "family": "exponential",
+      "parameters": [
+        -0.35
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.325",
+      "family": "exponential",
+      "parameters": [
+        -0.325
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.3",
+      "family": "exponential",
+      "parameters": [
+        -0.3
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.275",
+      "family": "exponential",
+      "parameters": [
+        -0.275
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.25",
+      "family": "exponential",
+      "parameters": [
+        -0.25
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.225",
+      "family": "exponential",
+      "parameters": [
+        -0.225
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.2",
+      "family": "exponential",
+      "parameters": [
+        -0.2
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.175",
+      "family": "exponential",
+      "parameters": [
+        -0.175
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.15",
+      "family": "exponential",
+      "parameters": [
+        -0.15
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.125",
+      "family": "exponential",
+      "parameters": [
+        -0.125
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.1",
+      "family": "exponential",
+      "parameters": [
+        -0.1
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.075",
+      "family": "exponential",
+      "parameters": [
+        -0.075
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.05",
+      "family": "exponential",
+      "parameters": [
+        -0.05
+      ]
+    },
+    {
+      "atom_id": "exponential:-0.025",
+      "family": "exponential",
+      "parameters": [
+        -0.025
+      ]
+    },
+    {
+      "atom_id": "exponential:0",
+      "family": "exponential",
+      "parameters": [
+        0.0
+      ]
+    },
+    {
+      "atom_id": "exponential:0.025",
+      "family": "exponential",
+      "parameters": [
+        0.025
+      ]
+    },
+    {
+      "atom_id": "exponential:0.05",
+      "family": "exponential",
+      "parameters": [
+        0.05
+      ]
+    },
+    {
+      "atom_id": "exponential:0.075",
+      "family": "exponential",
+      "parameters": [
+        0.075
+      ]
+    },
+    {
+      "atom_id": "exponential:0.1",
+      "family": "exponential",
+      "parameters": [
+        0.1
+      ]
+    },
+    {
+      "atom_id": "exponential:0.125",
+      "family": "exponential",
+      "parameters": [
+        0.125
+      ]
+    },
+    {
+      "atom_id": "exponential:0.15",
+      "family": "exponential",
+      "parameters": [
+        0.15
+      ]
+    },
+    {
+      "atom_id": "exponential:0.175",
+      "family": "exponential",
+      "parameters": [
+        0.175
+      ]
+    },
+    {
+      "atom_id": "exponential:0.2",
+      "family": "exponential",
+      "parameters": [
+        0.2
+      ]
+    },
+    {
+      "atom_id": "exponential:0.225",
+      "family": "exponential",
+      "parameters": [
+        0.225
+      ]
+    },
+    {
+      "atom_id": "exponential:0.25",
+      "family": "exponential",
+      "parameters": [
+        0.25
+      ]
+    },
+    {
+      "atom_id": "exponential:0.275",
+      "family": "exponential",
+      "parameters": [
+        0.275
+      ]
+    },
+    {
+      "atom_id": "exponential:0.3",
+      "family": "exponential",
+      "parameters": [
+        0.3
+      ]
+    },
+    {
+      "atom_id": "exponential:0.325",
+      "family": "exponential",
+      "parameters": [
+        0.325
+      ]
+    },
+    {
+      "atom_id": "exponential:0.35",
+      "family": "exponential",
+      "parameters": [
+        0.35
+      ]
+    },
+    {
+      "atom_id": "exponential:0.375",
+      "family": "exponential",
+      "parameters": [
+        0.375
+      ]
+    },
+    {
+      "atom_id": "exponential:0.4",
+      "family": "exponential",
+      "parameters": [
+        0.4
+      ]
+    },
+    {
+      "atom_id": "exponential:0.425",
+      "family": "exponential",
+      "parameters": [
+        0.425
+      ]
+    },
+    {
+      "atom_id": "exponential:0.45",
+      "family": "exponential",
+      "parameters": [
+        0.45
+      ]
+    },
+    {
+      "atom_id": "exponential:0.475",
+      "family": "exponential",
+      "parameters": [
+        0.475
+      ]
+    },
+    {
+      "atom_id": "exponential:0.5",
+      "family": "exponential",
+      "parameters": [
+        0.5
+      ]
+    },
+    {
+      "atom_id": "exponential:0.525",
+      "family": "exponential",
+      "parameters": [
+        0.525
+      ]
+    },
+    {
+      "atom_id": "exponential:0.55",
+      "family": "exponential",
+      "parameters": [
+        0.55
+      ]
+    },
+    {
+      "atom_id": "exponential:0.575",
+      "family": "exponential",
+      "parameters": [
+        0.575
+      ]
+    },
+    {
+      "atom_id": "exponential:0.6",
+      "family": "exponential",
+      "parameters": [
+        0.6
+      ]
+    },
+    {
+      "atom_id": "exponential:0.625",
+      "family": "exponential",
+      "parameters": [
+        0.625
+      ]
+    },
+    {
+      "atom_id": "exponential:0.65",
+      "family": "exponential",
+      "parameters": [
+        0.65
+      ]
+    },
+    {
+      "atom_id": "exponential:0.675",
+      "family": "exponential",
+      "parameters": [
+        0.675
+      ]
+    },
+    {
+      "atom_id": "exponential:0.7",
+      "family": "exponential",
+      "parameters": [
+        0.7
+      ]
+    },
+    {
+      "atom_id": "exponential:0.725",
+      "family": "exponential",
+      "parameters": [
+        0.725
+      ]
+    },
+    {
+      "atom_id": "exponential:0.75",
+      "family": "exponential",
+      "parameters": [
+        0.75
+      ]
+    },
+    {
+      "atom_id": "exponential:0.775",
+      "family": "exponential",
+      "parameters": [
+        0.775
+      ]
+    },
+    {
+      "atom_id": "exponential:0.8",
+      "family": "exponential",
+      "parameters": [
+        0.8
+      ]
+    },
+    {
+      "atom_id": "exponential:0.825",
+      "family": "exponential",
+      "parameters": [
+        0.825
+      ]
+    },
+    {
+      "atom_id": "exponential:0.85",
+      "family": "exponential",
+      "parameters": [
+        0.85
+      ]
+    },
+    {
+      "atom_id": "exponential:0.875",
+      "family": "exponential",
+      "parameters": [
+        0.875
+      ]
+    },
+    {
+      "atom_id": "exponential:0.9",
+      "family": "exponential",
+      "parameters": [
+        0.9
+      ]
+    },
+    {
+      "atom_id": "exponential:0.925",
+      "family": "exponential",
+      "parameters": [
+        0.925
+      ]
+    },
+    {
+      "atom_id": "exponential:0.95",
+      "family": "exponential",
+      "parameters": [
+        0.95
+      ]
+    },
+    {
+      "atom_id": "exponential:0.975",
+      "family": "exponential",
+      "parameters": [
+        0.975
+      ]
+    },
+    {
+      "atom_id": "exponential:1",
+      "family": "exponential",
+      "parameters": [
+        1.0
+      ]
+    },
+    {
+      "atom_id": "rational:-0.4",
+      "family": "rational",
+      "parameters": [
+        -0.4
+      ]
+    },
+    {
+      "atom_id": "rational:-0.3",
+      "family": "rational",
+      "parameters": [
+        -0.3
+      ]
+    },
+    {
+      "atom_id": "rational:-0.2",
+      "family": "rational",
+      "parameters": [
+        -0.2
+      ]
+    },
+    {
+      "atom_id": "rational:-0.1",
+      "family": "rational",
+      "parameters": [
+        -0.1
+      ]
+    },
+    {
+      "atom_id": "rational:0.1",
+      "family": "rational",
+      "parameters": [
+        0.1
+      ]
+    },
+    {
+      "atom_id": "rational:0.2",
+      "family": "rational",
+      "parameters": [
+        0.2
+      ]
+    },
+    {
+      "atom_id": "rational:0.3",
+      "family": "rational",
+      "parameters": [
+        0.3
+      ]
+    },
+    {
+      "atom_id": "rational:0.4",
+      "family": "rational",
+      "parameters": [
+        0.4
+      ]
+    },
+    {
+      "atom_id": "power:-0.4,0.5",
+      "family": "power",
+      "parameters": [
+        -0.4,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.4,1",
+      "family": "power",
+      "parameters": [
+        -0.4,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:-0.4,1.5",
+      "family": "power",
+      "parameters": [
+        -0.4,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.3,0.5",
+      "family": "power",
+      "parameters": [
+        -0.3,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.3,1",
+      "family": "power",
+      "parameters": [
+        -0.3,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:-0.3,1.5",
+      "family": "power",
+      "parameters": [
+        -0.3,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.2,0.5",
+      "family": "power",
+      "parameters": [
+        -0.2,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.2,1",
+      "family": "power",
+      "parameters": [
+        -0.2,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:-0.2,1.5",
+      "family": "power",
+      "parameters": [
+        -0.2,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.1,0.5",
+      "family": "power",
+      "parameters": [
+        -0.1,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:-0.1,1",
+      "family": "power",
+      "parameters": [
+        -0.1,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:-0.1,1.5",
+      "family": "power",
+      "parameters": [
+        -0.1,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:0.1,0.5",
+      "family": "power",
+      "parameters": [
+        0.1,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:0.1,1",
+      "family": "power",
+      "parameters": [
+        0.1,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:0.1,1.5",
+      "family": "power",
+      "parameters": [
+        0.1,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:0.2,0.5",
+      "family": "power",
+      "parameters": [
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:0.2,1",
+      "family": "power",
+      "parameters": [
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:0.2,1.5",
+      "family": "power",
+      "parameters": [
+        0.2,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:0.3,0.5",
+      "family": "power",
+      "parameters": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:0.3,1",
+      "family": "power",
+      "parameters": [
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:0.3,1.5",
+      "family": "power",
+      "parameters": [
+        0.3,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power:0.4,0.5",
+      "family": "power",
+      "parameters": [
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "atom_id": "power:0.4,1",
+      "family": "power",
+      "parameters": [
+        0.4,
+        1.0
+      ]
+    },
+    {
+      "atom_id": "power:0.4,1.5",
+      "family": "power",
+      "parameters": [
+        0.4,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "logarithm:-0.4",
+      "family": "logarithm",
+      "parameters": [
+        -0.4
+      ]
+    },
+    {
+      "atom_id": "logarithm:-0.3",
+      "family": "logarithm",
+      "parameters": [
+        -0.3
+      ]
+    },
+    {
+      "atom_id": "logarithm:-0.2",
+      "family": "logarithm",
+      "parameters": [
+        -0.2
+      ]
+    },
+    {
+      "atom_id": "logarithm:-0.1",
+      "family": "logarithm",
+      "parameters": [
+        -0.1
+      ]
+    },
+    {
+      "atom_id": "logarithm:0.1",
+      "family": "logarithm",
+      "parameters": [
+        0.1
+      ]
+    },
+    {
+      "atom_id": "logarithm:0.2",
+      "family": "logarithm",
+      "parameters": [
+        0.2
+      ]
+    },
+    {
+      "atom_id": "logarithm:0.3",
+      "family": "logarithm",
+      "parameters": [
+        0.3
+      ]
+    },
+    {
+      "atom_id": "logarithm:0.4",
+      "family": "logarithm",
+      "parameters": [
+        0.4
+      ]
+    },
+    {
+      "atom_id": "sine:0.5",
+      "family": "sine",
+      "parameters": [
+        0.5
+      ]
+    },
+    {
+      "atom_id": "cosine:0.5",
+      "family": "cosine",
+      "parameters": [
+        0.5
+      ]
+    },
+    {
+      "atom_id": "sine:1",
+      "family": "sine",
+      "parameters": [
+        1.0
+      ]
+    },
+    {
+      "atom_id": "cosine:1",
+      "family": "cosine",
+      "parameters": [
+        1.0
+      ]
+    },
+    {
+      "atom_id": "sine:1.5",
+      "family": "sine",
+      "parameters": [
+        1.5
+      ]
+    },
+    {
+      "atom_id": "cosine:1.5",
+      "family": "cosine",
+      "parameters": [
+        1.5
+      ]
+    },
+    {
+      "atom_id": "sine:2",
+      "family": "sine",
+      "parameters": [
+        2.0
+      ]
+    },
+    {
+      "atom_id": "cosine:2",
+      "family": "cosine",
+      "parameters": [
+        2.0
+      ]
+    }
+  ],
+  "dictionary_conditions": [
+    "in_dictionary",
+    "off_grid"
+  ],
+  "dictionary_storage_convention": {
+    "amortization": "fixed candidate dictionary counted once, outside per-model bytes",
+    "dictionary_index_bytes": 4,
+    "family_code_bytes": 1,
+    "fixed_dictionary_bytes": 1490,
+    "float64_bytes": 8,
+    "model_header_bytes": 8,
+    "parameter_count_bytes": 1
+  },
+  "dtype": "float64",
+  "experiment": "E04",
+  "extrapolation_grid": [
+    -0.68,
+    -0.671578947368421,
+    -0.6631578947368422,
+    -0.6547368421052632,
+    -0.6463157894736843,
+    -0.6378947368421053,
+    -0.6294736842105264,
+    -0.6210526315789474,
+    -0.6126315789473684,
+    -0.6042105263157895,
+    -0.5957894736842105,
+    -0.5873684210526317,
+    -0.5789473684210527,
+    -0.5705263157894738,
+    -0.5621052631578948,
+    -0.5536842105263158,
+    -0.5452631578947369,
+    -0.5368421052631579,
+    -0.5284210526315789,
+    -0.52,
+    0.52,
+    0.528421052631579,
+    0.5368421052631579,
+    0.5452631578947369,
+    0.5536842105263158,
+    0.5621052631578948,
+    0.5705263157894738,
+    0.5789473684210527,
+    0.5873684210526317,
+    0.5957894736842105,
+    0.6042105263157895,
+    0.6126315789473684,
+    0.6210526315789474,
+    0.6294736842105264,
+    0.6378947368421053,
+    0.6463157894736843,
+    0.6547368421052632,
+    0.6631578947368422,
+    0.671578947368421,
+    0.68
+  ],
+  "figures": [
+    "results/figures/e04_representative_targets.png",
+    "results/figures/e04_support_heatmaps.png",
+    "results/figures/e04_singular_value_spectra.png",
+    "results/figures/e04_error_vs_distinct_atoms.png",
+    "results/figures/e04_error_vs_serialized_size.png",
+    "results/figures/e04_error_vs_evaluation_cost.png",
+    "results/figures/e04_pareto_frontiers.png",
+    "results/figures/e04_joint_vs_independent_complexity.png",
+    "results/figures/e04_error_vs_functional_rank.png",
+    "results/figures/e04_in_vs_off_grid.png"
+  ],
+  "generation_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "interpolation_grid": [
+    -0.49,
+    -0.48,
+    -0.47,
+    -0.46,
+    -0.45,
+    -0.44,
+    -0.43,
+    -0.42,
+    -0.41000000000000003,
+    -0.4,
+    -0.39,
+    -0.38,
+    -0.37,
+    -0.36,
+    -0.35,
+    -0.33999999999999997,
+    -0.32999999999999996,
+    -0.32,
+    -0.31,
+    -0.3,
+    -0.29000000000000004,
+    -0.28,
+    -0.27,
+    -0.26,
+    -0.24,
+    -0.22999999999999998,
+    -0.21999999999999997,
+    -0.21000000000000002,
+    -0.2,
+    -0.19,
+    -0.18,
+    -0.16999999999999998,
+    -0.15999999999999998,
+    -0.14999999999999997,
+    -0.14,
+    -0.13,
+    -0.12,
+    -0.10999999999999999,
+    -0.09999999999999998,
+    -0.08999999999999997,
+    -0.08000000000000002,
+    -0.07,
+    -0.06,
+    -0.04999999999999999,
+    -0.03999999999999998,
+    -0.02999999999999997,
+    -0.020000000000000018,
+    -0.010000000000000009,
+    0.010000000000000009,
+    0.020000000000000018,
+    0.030000000000000027,
+    0.040000000000000036,
+    0.050000000000000044,
+    0.06000000000000005,
+    0.07000000000000006,
+    0.07999999999999996,
+    0.08999999999999997,
+    0.09999999999999998,
+    0.10999999999999999,
+    0.12,
+    0.13,
+    0.14,
+    0.15000000000000002,
+    0.16000000000000003,
+    0.17000000000000004,
+    0.18000000000000005,
+    0.19000000000000006,
+    0.20000000000000007,
+    0.20999999999999996,
+    0.21999999999999997,
+    0.22999999999999998,
+    0.24,
+    0.26,
+    0.27,
+    0.28,
+    0.29000000000000004,
+    0.30000000000000004,
+    0.31000000000000005,
+    0.32000000000000006,
+    0.33000000000000007,
+    0.33999999999999997,
+    0.35,
+    0.36,
+    0.37,
+    0.38,
+    0.39,
+    0.4,
+    0.41000000000000003,
+    0.42000000000000004,
+    0.43000000000000005,
+    0.44000000000000006,
+    0.45000000000000007,
+    0.45999999999999996,
+    0.47,
+    0.48,
+    0.49
+  ],
+  "max_individual_omp_atoms": 6,
+  "max_somp_atoms": "min(3*p, calibration point count, dictionary size)",
+  "methods": {
+    "B0": "independent OMP; validation-selected per-output support",
+    "B1": "deduplicated B0 pool; coefficients/predictions unchanged",
+    "B2": "output-RMS-normalized simultaneous OMP",
+    "B3": "0-2 common S-OMP atoms plus up to 3 per-output OMP atoms",
+    "B4": "calibration-fitted degree-12 Chebyshev coefficient SVD",
+    "B5": "ground-truth support oracle; excluded from competitive ranking"
+  },
+  "model_option_count": 25225,
+  "noise_levels": [
+    0.0,
+    0.0001,
+    0.01
+  ],
+  "output_counts": [
+    4,
+    8,
+    16
+  ],
+  "output_files": {
+    "matched_budgets": "results/e04_matched_budgets.csv",
+    "model_results": "results/e04_model_results.csv",
+    "rank_results": "results/e04_rank_results.csv",
+    "selected_models": "results/e04_selected_models.csv",
+    "supports": "results/e04_supports.csv"
+  },
+  "rank_relative_tolerance": 1e-10,
+  "reproduction_command": "python experiments/synthetic/e04_joint_functional_reconstruction.py --smoke && python experiments/synthetic/e04_joint_functional_reconstruction.py",
+  "runtime_environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "python": "3.12.3"
+  },
+  "runtime_seconds": 37.06707257399103,
+  "selected_model_count": 3240,
+  "sharing_regimes": [
+    "A1_complete",
+    "A2_partial",
+    "A3_none",
+    "A4_similar"
+  ],
+  "spacing_levels": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "validation_grid": [
+    -0.75,
+    -0.74,
+    -0.73,
+    -0.72,
+    -0.71,
+    -0.7,
+    0.7,
+    0.71,
+    0.72,
+    0.73,
+    0.74,
+    0.75
+  ],
+  "validation_tolerance": 0.05,
+  "zero_output_relative_tolerance": 1e-12
+}

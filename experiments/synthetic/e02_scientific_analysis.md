@@ -55,7 +55,7 @@ $$
 \mu=q\lambda,\quad A=\frac{s_0}{1+t},\quad B=tA.
 $$
 
-This changes the nonlinear parameterization using two observed anchors; it neither reduces total degrees of freedom in the original model nor creates new information. In particular, $s_0,s_1,M_0,M_1$ reconstruct $s_2,s_3$ on the nonsingular domain. The matched anchored derivative-space control uses the same $q,t$ parameterization, initial values and optimization budget, making it essential to distinguish the signature objective from the parameterization itself.
+This changes the nonlinear parameterization using two observed anchors; it neither reduces total degrees of freedom in the original model nor adds derivative information. In particular, $s_0,s_1,M_0,M_1$ reconstruct $s_2,s_3$ on the nonsingular domain. The matched anchored derivative-space control uses the same $q,t$ parameterization, initial values and optimization budget, making it essential to distinguish the signature objective from the parameterization itself.
 
 ## 3. Protocol and predictions fixed before the sweep
 

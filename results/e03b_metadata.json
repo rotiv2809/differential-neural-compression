@@ -1,0 +1,1501 @@
+{
+  "atom_budgets": [
+    1,
+    2,
+    3
+  ],
+  "calibration_grid": {
+    "lower": -0.5,
+    "point_count": 41,
+    "upper": 0.5
+  },
+  "calibration_points": 41,
+  "class_counts": {
+    "cosine": 24,
+    "exponential_logarithm": 24,
+    "exponential_rational": 24,
+    "fractional_power": 24,
+    "rational": 24,
+    "shifted_logarithm": 24,
+    "sine": 24,
+    "single_exponential": 24,
+    "three_family_mixture": 24,
+    "two_exponentials": 24
+  },
+  "class_labels": [
+    "single_exponential",
+    "two_exponentials",
+    "rational",
+    "fractional_power",
+    "shifted_logarithm",
+    "sine",
+    "cosine",
+    "exponential_rational",
+    "exponential_logarithm",
+    "three_family_mixture"
+  ],
+  "condition_number_validity_limit": 1000000000000.0,
+  "cpu_only": true,
+  "d4_fit_metadata": {
+    "cosine_00": {
+      "nfev": 17,
+      "objective_rmse": 0.9995347784327036,
+      "optimizer_status": "converged"
+    },
+    "cosine_01": {
+      "nfev": 17,
+      "objective_rmse": 0.9996142823183815,
+      "optimizer_status": "converged"
+    },
+    "cosine_02": {
+      "nfev": 11,
+      "objective_rmse": 0.9999235000699603,
+      "optimizer_status": "converged"
+    },
+    "cosine_03": {
+      "nfev": 13,
+      "objective_rmse": 0.9924703102111112,
+      "optimizer_status": "converged"
+    },
+    "cosine_04": {
+      "nfev": 12,
+      "objective_rmse": 0.9942846394789874,
+      "optimizer_status": "converged"
+    },
+    "cosine_05": {
+      "nfev": 13,
+      "objective_rmse": 0.9796073236994498,
+      "optimizer_status": "converged"
+    },
+    "cosine_06": {
+      "nfev": 16,
+      "objective_rmse": 0.9992765010822975,
+      "optimizer_status": "converged"
+    },
+    "cosine_07": {
+      "nfev": 15,
+      "objective_rmse": 0.9987657136349469,
+      "optimizer_status": "converged"
+    },
+    "cosine_08": {
+      "nfev": 13,
+      "objective_rmse": 0.993745487507485,
+      "optimizer_status": "converged"
+    },
+    "cosine_09": {
+      "nfev": 13,
+      "objective_rmse": 0.9799473304478327,
+      "optimizer_status": "converged"
+    },
+    "cosine_10": {
+      "nfev": 13,
+      "objective_rmse": 0.9868837019258065,
+      "optimizer_status": "converged"
+    },
+    "cosine_11": {
+      "nfev": 11,
+      "objective_rmse": 0.9985423347117991,
+      "optimizer_status": "converged"
+    },
+    "cosine_12": {
+      "nfev": 12,
+      "objective_rmse": 0.9919696703972513,
+      "optimizer_status": "converged"
+    },
+    "cosine_13": {
+      "nfev": 16,
+      "objective_rmse": 0.9994768893942839,
+      "optimizer_status": "converged"
+    },
+    "cosine_14": {
+      "nfev": 17,
+      "objective_rmse": 0.9997608092569599,
+      "optimizer_status": "converged"
+    },
+    "cosine_15": {
+      "nfev": 13,
+      "objective_rmse": 0.9809956085432754,
+      "optimizer_status": "converged"
+    },
+    "cosine_16": {
+      "nfev": 13,
+      "objective_rmse": 0.979639926770148,
+      "optimizer_status": "converged"
+    },
+    "cosine_17": {
+      "nfev": 13,
+      "objective_rmse": 0.979364211706968,
+      "optimizer_status": "converged"
+    },
+    "cosine_18": {
+      "nfev": 9,
+      "objective_rmse": 0.9999873824588343,
+      "optimizer_status": "converged"
+    },
+    "cosine_19": {
+      "nfev": 13,
+      "objective_rmse": 0.9868592662452288,
+      "optimizer_status": "converged"
+    },
+    "cosine_20": {
+      "nfev": 22,
+      "objective_rmse": 0.9978310147952837,
+      "optimizer_status": "converged"
+    },
+    "cosine_21": {
+      "nfev": 13,
+      "objective_rmse": 0.9938179296063931,
+      "optimizer_status": "converged"
+    },
+    "cosine_22": {
+      "nfev": 15,
+      "objective_rmse": 0.999039587477162,
+      "optimizer_status": "converged"
+    },
+    "cosine_23": {
+      "nfev": 13,
+      "objective_rmse": 0.9882416608735571,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_00": {
+      "nfev": 30,
+      "objective_rmse": 0.9032219106162553,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_01": {
+      "nfev": 17,
+      "objective_rmse": 0.5884722162840523,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_02": {
+      "nfev": 18,
+      "objective_rmse": 0.8427875129736399,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_03": {
+      "nfev": 28,
+      "objective_rmse": 0.36149318807433484,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_04": {
+      "nfev": 13,
+      "objective_rmse": 0.9984564635492091,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_05": {
+      "nfev": 19,
+      "objective_rmse": 0.9555554079751414,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_06": {
+      "nfev": 41,
+      "objective_rmse": 0.6559331320255588,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_07": {
+      "nfev": 32,
+      "objective_rmse": 0.7335900866066795,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_08": {
+      "nfev": 16,
+      "objective_rmse": 0.9978946423854318,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_09": {
+      "nfev": 18,
+      "objective_rmse": 0.9741293650714,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_10": {
+      "nfev": 35,
+      "objective_rmse": 0.7596556333491478,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_11": {
+      "nfev": 23,
+      "objective_rmse": 0.9168842727744271,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_12": {
+      "nfev": 31,
+      "objective_rmse": 0.8505941676980638,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_13": {
+      "nfev": 13,
+      "objective_rmse": 0.9956270213266017,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_14": {
+      "nfev": 27,
+      "objective_rmse": 0.3510214390028518,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_15": {
+      "nfev": 13,
+      "objective_rmse": 0.9999645557270801,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_16": {
+      "nfev": 21,
+      "objective_rmse": 0.9172514890648349,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_17": {
+      "nfev": 22,
+      "objective_rmse": 0.4379809635925863,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_18": {
+      "nfev": 120,
+      "objective_rmse": 0.9999112851915181,
+      "optimizer_status": "best_finite_start_not_converged"
+    },
+    "exponential_logarithm_19": {
+      "nfev": 11,
+      "objective_rmse": 0.9998878668049428,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_20": {
+      "nfev": 17,
+      "objective_rmse": 0.6314748503834429,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_21": {
+      "nfev": 15,
+      "objective_rmse": 0.8724747256434656,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_22": {
+      "nfev": 30,
+      "objective_rmse": 0.9024137389343423,
+      "optimizer_status": "converged"
+    },
+    "exponential_logarithm_23": {
+      "nfev": 28,
+      "objective_rmse": 0.7085608721081186,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_00": {
+      "nfev": 15,
+      "objective_rmse": 0.8707011942167892,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_01": {
+      "nfev": 15,
+      "objective_rmse": 0.9546115212268041,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_02": {
+      "nfev": 15,
+      "objective_rmse": 0.966077211787388,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_03": {
+      "nfev": 21,
+      "objective_rmse": 0.8566860654426546,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_04": {
+      "nfev": 10,
+      "objective_rmse": 0.9996211589559078,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_05": {
+      "nfev": 20,
+      "objective_rmse": 0.8456757907644603,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_06": {
+      "nfev": 34,
+      "objective_rmse": 0.38980112562001723,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_07": {
+      "nfev": 15,
+      "objective_rmse": 0.808018105937081,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_08": {
+      "nfev": 13,
+      "objective_rmse": 0.9956015797423018,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_09": {
+      "nfev": 12,
+      "objective_rmse": 0.9999076462738884,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_10": {
+      "nfev": 36,
+      "objective_rmse": 0.8411441874859729,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_11": {
+      "nfev": 32,
+      "objective_rmse": 0.7789104121802926,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_12": {
+      "nfev": 13,
+      "objective_rmse": 0.9949783839182721,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_13": {
+      "nfev": 21,
+      "objective_rmse": 0.8714269409419197,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_14": {
+      "nfev": 19,
+      "objective_rmse": 0.8294033873956494,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_15": {
+      "nfev": 13,
+      "objective_rmse": 0.9997150285171744,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_16": {
+      "nfev": 12,
+      "objective_rmse": 0.9983733280420393,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_17": {
+      "nfev": 15,
+      "objective_rmse": 0.9575262627161979,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_18": {
+      "nfev": 27,
+      "objective_rmse": 0.853663011268462,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_19": {
+      "nfev": 14,
+      "objective_rmse": 0.8256610310030086,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_20": {
+      "nfev": 15,
+      "objective_rmse": 0.9876162835054924,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_21": {
+      "nfev": 40,
+      "objective_rmse": 0.9330813572104723,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_22": {
+      "nfev": 17,
+      "objective_rmse": 0.8454964720163006,
+      "optimizer_status": "converged"
+    },
+    "exponential_rational_23": {
+      "nfev": 18,
+      "objective_rmse": 0.9488040150366199,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_00": {
+      "nfev": 120,
+      "objective_rmse": 0.9883272640298489,
+      "optimizer_status": "best_finite_start_not_converged"
+    },
+    "fractional_power_01": {
+      "nfev": 53,
+      "objective_rmse": 0.9857680708473375,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_02": {
+      "nfev": 14,
+      "objective_rmse": 0.9578200907824831,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_03": {
+      "nfev": 17,
+      "objective_rmse": 0.9765934937047077,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_04": {
+      "nfev": 55,
+      "objective_rmse": 0.9861638134719807,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_05": {
+      "nfev": 13,
+      "objective_rmse": 0.965287048428436,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_06": {
+      "nfev": 14,
+      "objective_rmse": 0.9591041584630496,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_07": {
+      "nfev": 17,
+      "objective_rmse": 0.9894582768116725,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_08": {
+      "nfev": 55,
+      "objective_rmse": 0.9855148450440725,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_09": {
+      "nfev": 13,
+      "objective_rmse": 0.9657586535734686,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_10": {
+      "nfev": 16,
+      "objective_rmse": 0.9980512162518193,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_11": {
+      "nfev": 18,
+      "objective_rmse": 0.9794170755129773,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_12": {
+      "nfev": 120,
+      "objective_rmse": 0.9947042600602475,
+      "optimizer_status": "best_finite_start_not_converged"
+    },
+    "fractional_power_13": {
+      "nfev": 16,
+      "objective_rmse": 0.9833487738748519,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_14": {
+      "nfev": 13,
+      "objective_rmse": 0.9662653061847141,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_15": {
+      "nfev": 84,
+      "objective_rmse": 0.9845765784314107,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_16": {
+      "nfev": 10,
+      "objective_rmse": 0.9999580940730365,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_17": {
+      "nfev": 120,
+      "objective_rmse": 0.9974008406426709,
+      "optimizer_status": "best_finite_start_not_converged"
+    },
+    "fractional_power_18": {
+      "nfev": 16,
+      "objective_rmse": 0.9999352861926016,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_19": {
+      "nfev": 13,
+      "objective_rmse": 0.9955275740011316,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_20": {
+      "nfev": 17,
+      "objective_rmse": 0.9918595277614481,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_21": {
+      "nfev": 14,
+      "objective_rmse": 0.9567611144436504,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_22": {
+      "nfev": 56,
+      "objective_rmse": 0.9857078970327995,
+      "optimizer_status": "converged"
+    },
+    "fractional_power_23": {
+      "nfev": 13,
+      "objective_rmse": 0.9607632425666004,
+      "optimizer_status": "converged"
+    },
+    "rational_00": {
+      "nfev": 15,
+      "objective_rmse": 0.855458892441093,
+      "optimizer_status": "converged"
+    },
+    "rational_01": {
+      "nfev": 15,
+      "objective_rmse": 0.8951033532655527,
+      "optimizer_status": "converged"
+    },
+    "rational_02": {
+      "nfev": 14,
+      "objective_rmse": 0.8399827741430732,
+      "optimizer_status": "converged"
+    },
+    "rational_03": {
+      "nfev": 15,
+      "objective_rmse": 0.907563187811617,
+      "optimizer_status": "converged"
+    },
+    "rational_04": {
+      "nfev": 14,
+      "objective_rmse": 0.8315094747266271,
+      "optimizer_status": "converged"
+    },
+    "rational_05": {
+      "nfev": 14,
+      "objective_rmse": 0.847725962996876,
+      "optimizer_status": "converged"
+    },
+    "rational_06": {
+      "nfev": 15,
+      "objective_rmse": 0.8951437594958889,
+      "optimizer_status": "converged"
+    },
+    "rational_07": {
+      "nfev": 14,
+      "objective_rmse": 0.8212194522211806,
+      "optimizer_status": "converged"
+    },
+    "rational_08": {
+      "nfev": 15,
+      "objective_rmse": 0.854720885871006,
+      "optimizer_status": "converged"
+    },
+    "rational_09": {
+      "nfev": 20,
+      "objective_rmse": 0.8899323657539986,
+      "optimizer_status": "converged"
+    },
+    "rational_10": {
+      "nfev": 15,
+      "objective_rmse": 0.8644604768944529,
+      "optimizer_status": "converged"
+    },
+    "rational_11": {
+      "nfev": 15,
+      "objective_rmse": 0.8997413554415333,
+      "optimizer_status": "converged"
+    },
+    "rational_12": {
+      "nfev": 15,
+      "objective_rmse": 0.8961776198452439,
+      "optimizer_status": "converged"
+    },
+    "rational_13": {
+      "nfev": 15,
+      "objective_rmse": 0.9334198800356345,
+      "optimizer_status": "converged"
+    },
+    "rational_14": {
+      "nfev": 25,
+      "objective_rmse": 0.8825357148179888,
+      "optimizer_status": "converged"
+    },
+    "rational_15": {
+      "nfev": 15,
+      "objective_rmse": 0.9029130018518827,
+      "optimizer_status": "converged"
+    },
+    "rational_16": {
+      "nfev": 19,
+      "objective_rmse": 0.8377787059189867,
+      "optimizer_status": "converged"
+    },
+    "rational_17": {
+      "nfev": 14,
+      "objective_rmse": 0.847098143183816,
+      "optimizer_status": "converged"
+    },
+    "rational_18": {
+      "nfev": 14,
+      "objective_rmse": 0.8328457970248871,
+      "optimizer_status": "converged"
+    },
+    "rational_19": {
+      "nfev": 15,
+      "objective_rmse": 0.8702299695332407,
+      "optimizer_status": "converged"
+    },
+    "rational_20": {
+      "nfev": 15,
+      "objective_rmse": 0.8582848311861272,
+      "optimizer_status": "converged"
+    },
+    "rational_21": {
+      "nfev": 15,
+      "objective_rmse": 0.9069882664604226,
+      "optimizer_status": "converged"
+    },
+    "rational_22": {
+      "nfev": 15,
+      "objective_rmse": 0.9017916605716285,
+      "optimizer_status": "converged"
+    },
+    "rational_23": {
+      "nfev": 14,
+      "objective_rmse": 0.8376229626407312,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_00": {
+      "nfev": 15,
+      "objective_rmse": 0.9336106739077078,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_01": {
+      "nfev": 15,
+      "objective_rmse": 0.9337025374948441,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_02": {
+      "nfev": 15,
+      "objective_rmse": 0.9324453737366218,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_03": {
+      "nfev": 15,
+      "objective_rmse": 0.9338048500905596,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_04": {
+      "nfev": 15,
+      "objective_rmse": 0.9382810397800307,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_05": {
+      "nfev": 15,
+      "objective_rmse": 0.9317738171771643,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_06": {
+      "nfev": 16,
+      "objective_rmse": 0.9375176042472999,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_07": {
+      "nfev": 15,
+      "objective_rmse": 0.9328067431112184,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_08": {
+      "nfev": 15,
+      "objective_rmse": 0.932142119107631,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_09": {
+      "nfev": 15,
+      "objective_rmse": 0.9317463920918727,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_10": {
+      "nfev": 15,
+      "objective_rmse": 0.9345899327604261,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_11": {
+      "nfev": 20,
+      "objective_rmse": 0.9455205038537904,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_12": {
+      "nfev": 15,
+      "objective_rmse": 0.9329909264292902,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_13": {
+      "nfev": 15,
+      "objective_rmse": 0.9350804685759381,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_14": {
+      "nfev": 15,
+      "objective_rmse": 0.9341567923809404,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_15": {
+      "nfev": 16,
+      "objective_rmse": 0.9399169008741433,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_16": {
+      "nfev": 15,
+      "objective_rmse": 0.9320843733316361,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_17": {
+      "nfev": 15,
+      "objective_rmse": 0.9317397264115955,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_18": {
+      "nfev": 15,
+      "objective_rmse": 0.9328208008093399,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_19": {
+      "nfev": 15,
+      "objective_rmse": 0.9317330583832735,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_20": {
+      "nfev": 15,
+      "objective_rmse": 0.9351712150485179,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_21": {
+      "nfev": 15,
+      "objective_rmse": 0.9331251338310027,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_22": {
+      "nfev": 15,
+      "objective_rmse": 0.9325431587037875,
+      "optimizer_status": "converged"
+    },
+    "shifted_logarithm_23": {
+      "nfev": 15,
+      "objective_rmse": 0.931863210456663,
+      "optimizer_status": "converged"
+    },
+    "sine_00": {
+      "nfev": 13,
+      "objective_rmse": 0.9798681494796851,
+      "optimizer_status": "converged"
+    },
+    "sine_01": {
+      "nfev": 13,
+      "objective_rmse": 0.9883417860629413,
+      "optimizer_status": "converged"
+    },
+    "sine_02": {
+      "nfev": 11,
+      "objective_rmse": 0.9999578017371487,
+      "optimizer_status": "converged"
+    },
+    "sine_03": {
+      "nfev": 13,
+      "objective_rmse": 0.9809407887287197,
+      "optimizer_status": "converged"
+    },
+    "sine_04": {
+      "nfev": 13,
+      "objective_rmse": 0.9901044935109922,
+      "optimizer_status": "converged"
+    },
+    "sine_05": {
+      "nfev": 13,
+      "objective_rmse": 0.9917755085879659,
+      "optimizer_status": "converged"
+    },
+    "sine_06": {
+      "nfev": 17,
+      "objective_rmse": 0.9998517665596052,
+      "optimizer_status": "converged"
+    },
+    "sine_07": {
+      "nfev": 13,
+      "objective_rmse": 0.979861647536508,
+      "optimizer_status": "converged"
+    },
+    "sine_08": {
+      "nfev": 12,
+      "objective_rmse": 0.995717958280297,
+      "optimizer_status": "converged"
+    },
+    "sine_09": {
+      "nfev": 12,
+      "objective_rmse": 0.9916673509765945,
+      "optimizer_status": "converged"
+    },
+    "sine_10": {
+      "nfev": 11,
+      "objective_rmse": 0.9981015737566546,
+      "optimizer_status": "converged"
+    },
+    "sine_11": {
+      "nfev": 11,
+      "objective_rmse": 0.9999688603074801,
+      "optimizer_status": "converged"
+    },
+    "sine_12": {
+      "nfev": 11,
+      "objective_rmse": 0.9999044332664747,
+      "optimizer_status": "converged"
+    },
+    "sine_13": {
+      "nfev": 11,
+      "objective_rmse": 0.9997597835456509,
+      "optimizer_status": "converged"
+    },
+    "sine_14": {
+      "nfev": 13,
+      "objective_rmse": 0.9880449761539928,
+      "optimizer_status": "converged"
+    },
+    "sine_15": {
+      "nfev": 17,
+      "objective_rmse": 0.9995176074914385,
+      "optimizer_status": "converged"
+    },
+    "sine_16": {
+      "nfev": 19,
+      "objective_rmse": 0.9982558460019986,
+      "optimizer_status": "converged"
+    },
+    "sine_17": {
+      "nfev": 13,
+      "objective_rmse": 0.9830881590177061,
+      "optimizer_status": "converged"
+    },
+    "sine_18": {
+      "nfev": 12,
+      "objective_rmse": 0.9948303012010874,
+      "optimizer_status": "converged"
+    },
+    "sine_19": {
+      "nfev": 15,
+      "objective_rmse": 0.9971554170578786,
+      "optimizer_status": "converged"
+    },
+    "sine_20": {
+      "nfev": 12,
+      "objective_rmse": 0.9906429947112975,
+      "optimizer_status": "converged"
+    },
+    "sine_21": {
+      "nfev": 13,
+      "objective_rmse": 0.989924616634064,
+      "optimizer_status": "converged"
+    },
+    "sine_22": {
+      "nfev": 11,
+      "objective_rmse": 0.9978169876881537,
+      "optimizer_status": "converged"
+    },
+    "sine_23": {
+      "nfev": 12,
+      "objective_rmse": 0.9929122442508015,
+      "optimizer_status": "converged"
+    },
+    "single_exponential_00": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_01": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_02": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_03": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_04": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_05": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_06": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_07": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_08": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_09": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_10": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_11": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_12": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_13": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_14": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_15": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_16": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_17": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_18": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_19": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_20": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_21": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_22": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "single_exponential_23": {
+      "nfev": 0,
+      "objective_rmse": null,
+      "optimizer_status": "ok"
+    },
+    "three_family_mixture_00": {
+      "nfev": 14,
+      "objective_rmse": 0.9977199774802294,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_01": {
+      "nfev": 13,
+      "objective_rmse": 0.9967319957136672,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_02": {
+      "nfev": 13,
+      "objective_rmse": 0.997298233426404,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_03": {
+      "nfev": 39,
+      "objective_rmse": 0.9999990439877207,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_04": {
+      "nfev": 23,
+      "objective_rmse": 0.5698359319922229,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_05": {
+      "nfev": 15,
+      "objective_rmse": 0.9942406516209777,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_06": {
+      "nfev": 15,
+      "objective_rmse": 0.8772789966685387,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_07": {
+      "nfev": 15,
+      "objective_rmse": 0.995308213383252,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_08": {
+      "nfev": 10,
+      "objective_rmse": 0.9999498151293545,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_09": {
+      "nfev": 15,
+      "objective_rmse": 0.9513242287226572,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_10": {
+      "nfev": 14,
+      "objective_rmse": 0.9531823680366437,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_11": {
+      "nfev": 14,
+      "objective_rmse": 0.994689459570243,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_12": {
+      "nfev": 15,
+      "objective_rmse": 0.979663708323372,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_13": {
+      "nfev": 41,
+      "objective_rmse": 0.9552370856416199,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_14": {
+      "nfev": 13,
+      "objective_rmse": 0.9982787893543068,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_15": {
+      "nfev": 12,
+      "objective_rmse": 0.9984979489129873,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_16": {
+      "nfev": 42,
+      "objective_rmse": 0.9983377367257358,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_17": {
+      "nfev": 15,
+      "objective_rmse": 0.9790648375716842,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_18": {
+      "nfev": 19,
+      "objective_rmse": 0.9739278324930793,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_19": {
+      "nfev": 26,
+      "objective_rmse": 0.7226976327686737,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_20": {
+      "nfev": 14,
+      "objective_rmse": 0.910196022413559,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_21": {
+      "nfev": 17,
+      "objective_rmse": 0.9814881473497664,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_22": {
+      "nfev": 13,
+      "objective_rmse": 0.9752599366362589,
+      "optimizer_status": "converged"
+    },
+    "three_family_mixture_23": {
+      "nfev": 15,
+      "objective_rmse": 0.8909493914656808,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_00": {
+      "nfev": 23,
+      "objective_rmse": 0.042098266798656324,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_01": {
+      "nfev": 31,
+      "objective_rmse": 0.5723269180833364,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_02": {
+      "nfev": 24,
+      "objective_rmse": 0.29823489083528815,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_03": {
+      "nfev": 23,
+      "objective_rmse": 0.06928705231160277,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_04": {
+      "nfev": 24,
+      "objective_rmse": 0.07282252996466068,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_05": {
+      "nfev": 38,
+      "objective_rmse": 0.4698216653095194,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_06": {
+      "nfev": 21,
+      "objective_rmse": 0.5892213889991389,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_07": {
+      "nfev": 31,
+      "objective_rmse": 0.6011686659896883,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_08": {
+      "nfev": 33,
+      "objective_rmse": 0.305320849187433,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_09": {
+      "nfev": 24,
+      "objective_rmse": 0.410483833521267,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_10": {
+      "nfev": 25,
+      "objective_rmse": 0.5744330975769341,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_11": {
+      "nfev": 39,
+      "objective_rmse": 0.25958874797348513,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_12": {
+      "nfev": 23,
+      "objective_rmse": 0.24007300749823357,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_13": {
+      "nfev": 24,
+      "objective_rmse": 0.29932250155407847,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_14": {
+      "nfev": 30,
+      "objective_rmse": 0.7264335921569496,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_15": {
+      "nfev": 26,
+      "objective_rmse": 0.5541816553352179,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_16": {
+      "nfev": 21,
+      "objective_rmse": 0.19777641120917103,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_17": {
+      "nfev": 36,
+      "objective_rmse": 0.48793669274570567,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_18": {
+      "nfev": 24,
+      "objective_rmse": 0.12859766389966748,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_19": {
+      "nfev": 26,
+      "objective_rmse": 0.6706201376020288,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_20": {
+      "nfev": 40,
+      "objective_rmse": 0.6735041251359247,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_21": {
+      "nfev": 22,
+      "objective_rmse": 0.22416427242690556,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_22": {
+      "nfev": 24,
+      "objective_rmse": 0.28652556470475443,
+      "optimizer_status": "converged"
+    },
+    "two_exponentials_23": {
+      "nfev": 49,
+      "objective_rmse": 0.05989695579194656,
+      "optimizer_status": "converged"
+    }
+  },
+  "descriptor_observation_budgets": {
+    "D0": {
+      "continuous_fitted_parameters": 0,
+      "observations": 12,
+      "type": "function values sampled from the 41-point calibration grid on [-0.5,0.5]"
+    },
+    "D1": {
+      "continuous_fitted_parameters": 0,
+      "observations": 12,
+      "type": "raw derivatives"
+    },
+    "D2": {
+      "continuous_fitted_parameters": 0,
+      "observations": 12,
+      "type": "raw derivatives"
+    },
+    "D3": {
+      "continuous_fitted_parameters": 0,
+      "observations": 12,
+      "type": "raw derivatives"
+    },
+    "D4": {
+      "continuous_fitted_parameters": 9,
+      "observations": 12,
+      "optimizer": "E03 mixed k=3 deterministic multi-start",
+      "type": "raw derivatives"
+    },
+    "D5": {
+      "continuous_fitted_parameters": 0,
+      "observations": 12,
+      "type": "raw derivatives"
+    }
+  },
+  "dictionary": [
+    {
+      "atom_id": "constant",
+      "family": "constant",
+      "parameters": []
+    },
+    {
+      "atom_id": "exp_-1.00",
+      "family": "exponential",
+      "parameters": [
+        -1.0
+      ]
+    },
+    {
+      "atom_id": "exp_-0.50",
+      "family": "exponential",
+      "parameters": [
+        -0.5
+      ]
+    },
+    {
+      "atom_id": "exp_+0.50",
+      "family": "exponential",
+      "parameters": [
+        0.5
+      ]
+    },
+    {
+      "atom_id": "exp_+1.00",
+      "family": "exponential",
+      "parameters": [
+        1.0
+      ]
+    },
+    {
+      "atom_id": "rational_-0.35",
+      "family": "rational",
+      "parameters": [
+        -0.35
+      ]
+    },
+    {
+      "atom_id": "rational_-0.20",
+      "family": "rational",
+      "parameters": [
+        -0.2
+      ]
+    },
+    {
+      "atom_id": "rational_+0.20",
+      "family": "rational",
+      "parameters": [
+        0.2
+      ]
+    },
+    {
+      "atom_id": "rational_+0.35",
+      "family": "rational",
+      "parameters": [
+        0.35
+      ]
+    },
+    {
+      "atom_id": "power_-0.30_0.6",
+      "family": "power",
+      "parameters": [
+        -0.3,
+        0.6
+      ]
+    },
+    {
+      "atom_id": "power_-0.30_1.5",
+      "family": "power",
+      "parameters": [
+        -0.3,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "power_+0.30_0.6",
+      "family": "power",
+      "parameters": [
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "atom_id": "power_+0.30_1.5",
+      "family": "power",
+      "parameters": [
+        0.3,
+        1.5
+      ]
+    },
+    {
+      "atom_id": "log_-0.30",
+      "family": "logarithm",
+      "parameters": [
+        -0.3
+      ]
+    },
+    {
+      "atom_id": "log_+0.30",
+      "family": "logarithm",
+      "parameters": [
+        0.3
+      ]
+    },
+    {
+      "atom_id": "sine_0.8",
+      "family": "sine",
+      "parameters": [
+        0.8
+      ]
+    },
+    {
+      "atom_id": "cosine_0.8",
+      "family": "cosine",
+      "parameters": [
+        0.8
+      ]
+    },
+    {
+      "atom_id": "sine_1.6",
+      "family": "sine",
+      "parameters": [
+        1.6
+      ]
+    },
+    {
+      "atom_id": "cosine_1.6",
+      "family": "cosine",
+      "parameters": [
+        1.6
+      ]
+    }
+  ],
+  "dtype": "float64",
+  "evaluation_grid": {
+    "lower": -1.0,
+    "point_count": 101,
+    "upper": 1.0
+  },
+  "evaluation_points": 101,
+  "experiment": "E03-B",
+  "figures": [
+    "results/figures/e03b_intra_inter_distances.png",
+    "results/figures/e03b_classification_performance.png",
+    "results/figures/e03b_confusion_matrices.png",
+    "results/figures/e03b_classification_vs_noise.png",
+    "results/figures/e03b_distance_vs_transfer_penalty.png",
+    "results/figures/e03b_transfer_error_by_neighbor.png",
+    "results/figures/e03b_descriptor_validity.png",
+    "results/figures/e03b_descriptor_pca.png"
+  ],
+  "function_value_descriptor_grid": [
+    -0.5,
+    -0.4,
+    -0.32499999999999996,
+    -0.22499999999999998,
+    -0.125,
+    -0.04999999999999999,
+    0.050000000000000044,
+    0.125,
+    0.2250000000000001,
+    0.32500000000000007,
+    0.4,
+    0.5
+  ],
+  "functional_accuracy_threshold": 0.001,
+  "generation_seed": 303,
+  "noise_model_definitions": {
+    "additive_normalized_derivative": "s_n + sigma*max(abs(s_0..s_11))*z_n",
+    "relative_derivative": "s_n * (1 + sigma*z_n)"
+  },
+  "noise_models": [
+    "relative_derivative",
+    "additive_normalized_derivative"
+  ],
+  "noise_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "noise_sigmas": [
+    0.0,
+    1e-08,
+    1e-06,
+    0.0001,
+    0.01
+  ],
+  "output_files": {
+    "classification": "results/e03b_classification.csv",
+    "descriptors": "results/e03b_descriptors.csv",
+    "family_distances": "results/e03b_family_distances.csv",
+    "independent_bases": "results/e03b_independent_bases.csv",
+    "noise_robustness": "results/e03b_noise_robustness.csv",
+    "positive_controls": "results/e03b_positive_controls.csv",
+    "stress_tests": "results/e03b_stress_tests.csv",
+    "transfer_correlations": "results/e03b_transfer_correlations.csv",
+    "transfer_pairs": "results/e03b_transfer_pairs.csv",
+    "transfer_summary": "results/e03b_transfer_summary.csv",
+    "transform_robustness": "results/e03b_transform_robustness.csv"
+  },
+  "preliminary_e03_audit": "experiments/synthetic/e03b_preliminary_audit.md",
+  "preregistered_protocol": "experiments/synthetic/e03b_protocol.md",
+  "random_neighbor_draws": 50,
+  "relative_error_ratio_tolerance": 1e-12,
+  "reproduction_command": "python experiments/synthetic/e03b_structural_similarity.py --smoke && python experiments/synthetic/e03b_structural_similarity.py",
+  "runtime_environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "scipy": "1.18.1"
+  },
+  "runtime_seconds": 47.48126967297867,
+  "split_counts": {
+    "test": 50,
+    "train": 140,
+    "validation": 50
+  },
+  "split_seed": 2026,
+  "transfer_parameter_count": "k fitted linear coefficients in original coordinates; k coefficients plus two anchor-alignment scalars when aligned",
+  "transform_seed": 314
+}

@@ -1,4 +1,12 @@
-"""Evaluation metrics and held-out comparisons.
+"""Evaluation metrics and held-out comparisons."""
 
-TODO: implement and test the reference version.
-"""
+import torch
+
+
+def relative_mse(y_student: torch.Tensor, y_teacher: torch.Tensor) -> torch.Tensor:
+    denominator = y_teacher.pow(2).sum()
+    if denominator == torch.zeros_like(denominator):
+        raise ValueError("y_teacher is all zeros")
+    else:
+        mse = (y_student - y_teacher).pow(2).sum() / denominator
+        return mse

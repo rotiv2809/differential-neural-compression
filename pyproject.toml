@@ -5,14 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "differential-neural-compression"
 version = "0.1.0"
-description = "Exploratory research on derivative-aware neural compression"
+description = "Controlled experiments on differential representations and shared functional reconstruction"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "ruff"]
-research = ["numpy", "scipy", "matplotlib", "torch", "transformers", "datasets"]
+research = ["numpy", "scipy", "matplotlib", "torch"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -9,7 +9,6 @@ from pathlib import Path
 
 import torch
 
-
 ROOT = Path(__file__).resolve().parents[2]
 RESULTS = ROOT / "results"
 ORDERS = tuple(range(31))
@@ -22,7 +21,9 @@ TAYLOR_ORDERS = tuple(range(2, 33, 2))
 NEAR_ZERO_RELATIVE_THRESHOLD = 1e-12
 
 
-def exponential_mixture(q: float, amplitude_ratio: float, order: int = 32) -> torch.Tensor:
+def exponential_mixture(
+    q: float, amplitude_ratio: float, order: int = 32
+) -> torch.Tensor:
     """Unscaled derivatives at x0=0 for exp(x) + b*exp(q*x), in float64."""
     n = torch.arange(order + 1, dtype=torch.float64)
     return 1.0 + amplitude_ratio * torch.pow(torch.tensor(q, dtype=torch.float64), n)
@@ -131,9 +132,11 @@ def _sample_rows(
     exact_function = lambda x: math.exp(x) + amplitude_ratio * math.exp(q * x)
     rows = []
     for n in ORDERS:
-        true_m = 1.0 + ((1.0 - q) ** 2 * amplitude_ratio * q**n) / (
-            1.0 + q * amplitude_ratio * q**n
-        ) ** 2
+        true_m = (
+            1.0
+            + ((1.0 - q) ** 2 * amplitude_ratio * q**n)
+            / (1.0 + q * amplitude_ratio * q**n) ** 2
+        )
         true_excess = true_m - 1.0
         true_det = amplitude_ratio * q**n * (1.0 - q) ** 2
         observed_m = signatures[n]
@@ -156,8 +159,7 @@ def _sample_rows(
             / torch.linalg.matrix_norm(true_hankel)
         ).item()
         determinant_relative_condition = (
-            abs(truth[n].item() * truth[n + 2].item())
-            + truth[n + 1].item() ** 2
+            abs(truth[n].item() * truth[n + 2].item()) + truth[n + 1].item() ** 2
         ) / abs(true_det)
 
         predicted_noise_change = (
@@ -207,11 +209,14 @@ def _sample_rows(
             else None
         )
 
-        def max_abs_error(approximation: list[float] | None) -> float | None:
+        def max_abs_error(
+            approximation: list[float] | None,
+            exact_points: list[float] = exact_at_points,
+        ) -> float | None:
             if approximation is None or not all(map(math.isfinite, approximation)):
                 return None
             return max(
-                abs(approximation[i] - exact_at_points[i])
+                abs(approximation[i] - exact_points[i])
                 for i in range(len(TAYLOR_POINTS))
             )
 
@@ -257,9 +262,7 @@ def _sample_rows(
                     else None
                 ),
                 "M_minus_1_relative_error": (
-                    _relative_error(
-                        abs((observed_m - 1.0) - true_excess), true_excess
-                    )
+                    _relative_error(abs((observed_m - 1.0) - true_excess), true_excess)
                     if observed_m is not None
                     else None
                 ),
@@ -271,15 +274,11 @@ def _sample_rows(
                 "determinant_identity_absolute_error": _finite(identity_error),
                 "hankel_condition_true": _condition(true_hankel),
                 "hankel_condition_observed": _condition(observed_hankel),
-                "hankel_relative_perturbation": _finite(
-                    matrix_relative_perturbation
-                ),
+                "hankel_relative_perturbation": _finite(matrix_relative_perturbation),
                 "determinant_relative_condition": determinant_relative_condition,
                 "noise_first_order_prediction": predicted_noise_change,
                 "M_fractional_change": _finite(actual_noise_change),
-                "noise_first_order_residual": _finite(
-                    noise_linearization_residual
-                ),
+                "noise_first_order_residual": _finite(noise_linearization_residual),
                 "reconstructed_derivative_order": derivative_index,
                 "reconstructed_derivative": _finite(recovered_derivative),
                 "derivative_absolute_error": _finite(derivative_error),
@@ -315,7 +314,10 @@ def run_sweep() -> list[dict[str, object]]:
             for sigma in NOISE_LEVELS:
                 for seed in SEEDS:
                     noises = _noise_sequences(truth, sigma, seed)
-                    for noise_model, (observed, relative_perturbation) in noises.items():
+                    for noise_model, (
+                        observed,
+                        relative_perturbation,
+                    ) in noises.items():
                         results.extend(
                             _sample_rows(
                                 q,
@@ -336,9 +338,7 @@ def write_results(rows: list[dict[str, object]]) -> None:
     table_path = RESULTS / "tables" / "e01_results.csv"
     table_path.parent.mkdir(parents=True, exist_ok=True)
     with table_path.open("w", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(
-            file, fieldnames=list(rows[0]), lineterminator="\n"
-        )
+        writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 

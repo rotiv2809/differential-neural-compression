@@ -1,0 +1,136 @@
+{
+  "experiment": "E03",
+  "dtype": "numpy.float64",
+  "target_count": 18,
+  "target_ids": [
+    "control_pure_exponential",
+    "control_reciprocal_rational",
+    "control_negative_fractional_power",
+    "control_positive_fractional_power",
+    "control_shifted_logarithm",
+    "diagnostic_unshifted_logarithm",
+    "heterogeneous_exponential_rational_1",
+    "heterogeneous_exponential_rational_2",
+    "heterogeneous_exponential_logarithmic_1",
+    "heterogeneous_exponential_logarithmic_2",
+    "heterogeneous_exponential_fractional_1",
+    "heterogeneous_exponential_fractional_2",
+    "heterogeneous_three_family_1",
+    "heterogeneous_three_family_2",
+    "heterogeneous_three_family_3",
+    "synthetic_algebraic_k1",
+    "synthetic_mixed_k2",
+    "synthetic_shifted_mixed_k3"
+  ],
+  "target_categories": {
+    "analytical_control": 5,
+    "heterogeneous": 9,
+    "signature_generated_control": 3,
+    "zero_anchor_diagnostic": 1
+  },
+  "observation_counts": [
+    8,
+    16
+  ],
+  "noise_models": [
+    "relative_coefficient",
+    "additive_coefficient"
+  ],
+  "noise_sigmas": [
+    1e-08,
+    1e-06,
+    0.0001,
+    0.01
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "noise_configurations_per_target_budget": 41,
+  "total_observation_configurations": 1476,
+  "result_row_count": 39852,
+  "families": [
+    "algebraic",
+    "geometric",
+    "mixed",
+    "shifted_mixed"
+  ],
+  "atom_counts": [
+    1,
+    2,
+    3
+  ],
+  "bounds": {
+    "theta": [
+      -0.04,
+      0.04
+    ],
+    "rho": [
+      -0.8,
+      0.8
+    ],
+    "alpha": [
+      0.25,
+      2.0
+    ],
+    "gamma": [
+      0.5,
+      4.0
+    ]
+  },
+  "optimizer": {
+    "starts": 2,
+    "max_nfev_per_start": 60,
+    "total_max_nfev": 120,
+    "method": "scipy.optimize.least_squares(method='trf', x_scale='jac')",
+    "ftol": 1e-09,
+    "xtol": 1e-09,
+    "gtol": 1e-09
+  },
+  "common_reconstruction_degree": 32,
+  "reference_order": 128,
+  "interpolation_interval": [
+    -0.5,
+    0.5
+  ],
+  "generalization_intervals": [
+    "[-1,-0.5)",
+    "(0.5,1]"
+  ],
+  "function_accuracy_threshold_relative_interpolation_l2": 0.01,
+  "signature_denominator_relative_tolerance_local_triplet": 1e-12,
+  "pade_degree_rule": {
+    "8": [
+      3,
+      4
+    ],
+    "16": [
+      7,
+      8
+    ]
+  },
+  "pade_parameter_count": {
+    "8": 8,
+    "16": 16
+  },
+  "pade_denominator_constant": 1.0,
+  "pade_condition_threshold": 1000000000000.0,
+  "preregistered_expectations": [
+    "Exact-compatible signature families should recover clean compatible targets.",
+    "Shifted algebraic atoms may improve reconstruction in functions with shifted derivative-order decay.",
+    "Richer signature families may overfit observed orders.",
+    "Fitting M_n does not add information compared with the same finite jet and anchors.",
+    "Pad\u00e9 is expected to be a strong rational-target control.",
+    "Low signature-fitting loss need not imply accurate function reconstruction.",
+    "No consistent advantage for signature-space fitting is assumed."
+  ],
+  "additive_noise_definition": "c_i + sigma*max(abs(clean observed coefficients))*z_i; different from raw-derivative additive noise in E01/E02.",
+  "ground_truth_parameters_passed_to_estimators": false,
+  "full_sweep_runtime_seconds": 375.3277695849829,
+  "results_csv": "results/tables/e03_results.csv",
+  "results_json": "results/e03_results.json",
+  "preregistered_protocol": "experiments/synthetic/e03_preregistered_protocol.md"
+}

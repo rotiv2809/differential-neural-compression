@@ -95,15 +95,20 @@ def _truth(value: str) -> bool:
 
 
 def _finite_parameters(row: dict[str, str]) -> bool:
-    values = [_number(row.get(name)) for name in (
-        "lambda_estimate", "mu_estimate", "A_estimate", "B_estimate"
-    )]
+    values = [
+        _number(row.get(name))
+        for name in ("lambda_estimate", "mu_estimate", "A_estimate", "B_estimate")
+    ]
     return all(value is not None and math.isfinite(value) for value in values)
 
 
 def _quantile(values: list[float], percentile: float) -> float | None:
     return (
-        float(np.quantile(np.asarray(values, dtype=np.float64), percentile, method="linear"))
+        float(
+            np.quantile(
+                np.asarray(values, dtype=np.float64), percentile, method="linear"
+            )
+        )
         if values
         else None
     )
@@ -223,16 +228,11 @@ def _run_scaled_methods(observations: torch.Tensor, factor: float):
         "prony_minimal_explicit": minimal_prony_explicit(scaled[:4]),
         "prony_overdetermined": overdetermined_prony(scaled),
         "matrix_pencil": pencil_fit,
-        "nonlinear_direct": direct_nonlinear_fit(
-            scaled, amplitude_scale=factor
-        ),
+        "nonlinear_direct": direct_nonlinear_fit(scaled, amplitude_scale=factor),
         "nonlinear_variable_projection": variable_projection_fit(scaled),
     }
     return (
-        {
-            method: _scale_fit_amplitudes(fit, factor)
-            for method, fit in fits.items()
-        },
+        {method: _scale_fit_amplitudes(fit, factor) for method, fit in fits.items()},
         pencil_diagnostics,
     )
 
@@ -246,11 +246,11 @@ def run_scaling_audit(
     }
     configurations: dict[tuple[str, ...], dict[str, str]] = {}
     for row in baseline_rows:
-        configurations.setdefault(
-            tuple(row[key] for key in CONFIG_KEYS), row
-        )
+        configurations.setdefault(tuple(row[key] for key in CONFIG_KEYS), row)
     if len(configurations) != 12600:
-        raise ValueError(f"Expected 12,600 baseline configurations, got {len(configurations)}")
+        raise ValueError(
+            f"Expected 12,600 baseline configurations, got {len(configurations)}"
+        )
 
     audit_rows = []
     for index, (config, baseline_row) in enumerate(configurations.items(), start=1):
@@ -351,7 +351,10 @@ def run_scaling_audit(
                     result[f"scaled_minus_baseline_{metric}"] = None
             audit_rows.append(result)
         if index % 500 == 0 or index == len(configurations):
-            print(f"Scaling audit processed {index}/{len(configurations)} configurations", flush=True)
+            print(
+                f"Scaling audit processed {index}/{len(configurations)} configurations",
+                flush=True,
+            )
     return audit_rows
 
 
@@ -421,8 +424,7 @@ def _phase_groups(rows: list[dict[str, str]], method: str, metric: str):
             values = [
                 float(row[metric])
                 for row in group
-                if row[metric]
-                and math.isfinite(float(row[metric]))
+                if row[metric] and math.isfinite(float(row[metric]))
             ]
             means[yi, xi] = statistics.fmean(values) if values else np.nan
             valid_fraction[yi, xi] = (
@@ -477,7 +479,9 @@ def write_shared_phase_diagrams(rows: list[dict[str, str]]) -> None:
                 image, origin="lower", aspect="auto", norm=norm, cmap=cmap
             )
             finite = image[np.isfinite(image)]
-            if finite.size and float(np.min(finite)) < threshold < float(np.max(finite)):
+            if finite.size and float(np.min(finite)) < threshold < float(
+                np.max(finite)
+            ):
                 ax.contour(image, levels=[threshold], colors="white", origin="lower")
             for yi, xi in zip(*np.where(validity < PHASE_VALID_FRACTION_THRESHOLD)):
                 ax.scatter(xi, yi, marker="x", color="black", s=18, linewidths=0.8)

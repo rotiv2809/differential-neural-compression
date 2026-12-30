@@ -8,9 +8,9 @@ import json
 import math
 import sys
 import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Callable
 
 import numpy as np
 import torch
@@ -27,7 +27,6 @@ from experiments.synthetic.e01_analytical_signatures import (
     _noise_sequences,
     signature_value,
 )
-
 
 RESULTS = ROOT / "results"
 LAMBDA_VALUES = (0.5, 1.0, 2.0)
@@ -115,12 +114,20 @@ def minimal_prony_explicit(observations: torch.Tensor) -> Identification:
     denominator = s0 * s2 - s1.square()
     if not torch.isfinite(denominator):
         return Identification(
-            "prony_minimal_explicit", None, None, "nonfinite_denominator", False,
+            "prony_minimal_explicit",
+            None,
+            None,
+            "nonfinite_denominator",
+            False,
             runtime_seconds=time.perf_counter() - start,
         )
     if denominator.item() == 0.0:
         return Identification(
-            "prony_minimal_explicit", None, None, "singular_denominator", False,
+            "prony_minimal_explicit",
+            None,
+            None,
+            "singular_denominator",
+            False,
             runtime_seconds=time.perf_counter() - start,
         )
     sum_modes = (s0 * s3 - s1 * s2) / denominator
@@ -137,17 +144,23 @@ def minimal_prony_linear(observations: torch.Tensor) -> Identification:
     denominator = s0 * s2 - s1.square()
     if not torch.isfinite(denominator):
         return Identification(
-            "prony_minimal_linear", None, None, "nonfinite_denominator", False,
+            "prony_minimal_linear",
+            None,
+            None,
+            "nonfinite_denominator",
+            False,
             runtime_seconds=time.perf_counter() - start,
         )
     if denominator.item() == 0.0:
         return Identification(
-            "prony_minimal_linear", None, None, "singular_denominator", False,
+            "prony_minimal_linear",
+            None,
+            None,
+            "singular_denominator",
+            False,
             runtime_seconds=time.perf_counter() - start,
         )
-    matrix = torch.stack(
-        (torch.stack((s1, -s0)), torch.stack((s2, -s1)))
-    )
+    matrix = torch.stack((torch.stack((s1, -s0)), torch.stack((s2, -s1))))
     rhs = torch.stack((s2, s3))
     solution = torch.linalg.solve(matrix, rhs)
     return _prony_roots(
@@ -159,13 +172,15 @@ def overdetermined_prony(observations: torch.Tensor) -> Identification:
     """Estimate a second-order recurrence from every available derivative."""
     start = time.perf_counter()
     n = observations.numel()
-    matrix = torch.stack(
-        (observations[1 : n - 1], -observations[: n - 2]), dim=1
-    )
+    matrix = torch.stack((observations[1 : n - 1], -observations[: n - 2]), dim=1)
     target = observations[2:]
     if not torch.isfinite(matrix).all() or not torch.isfinite(target).all():
         return Identification(
-            "prony_overdetermined", None, None, "nonfinite_observations", False,
+            "prony_overdetermined",
+            None,
+            None,
+            "nonfinite_observations",
+            False,
             runtime_seconds=time.perf_counter() - start,
         )
     coefficients = torch.linalg.lstsq(matrix, target).solution
@@ -190,12 +205,20 @@ def _prony_roots(
     discriminant = sum_modes.square() - 4.0 * product_modes
     if not torch.isfinite(discriminant):
         return Identification(
-            method, None, None, "nonfinite_discriminant", False,
+            method,
+            None,
+            None,
+            "nonfinite_discriminant",
+            False,
             runtime_seconds=time.perf_counter() - started,
         )
     if discriminant.item() < 0.0:
         return Identification(
-            method, None, None, "negative_discriminant", False,
+            method,
+            None,
+            None,
+            "negative_discriminant",
+            False,
             runtime_seconds=time.perf_counter() - started,
         )
     root = torch.sqrt(discriminant)
@@ -205,10 +228,18 @@ def _prony_roots(
     )
     if amplitudes is None:
         return Identification(
-            method, tuple(x.item() for x in modes), None, "amplitude_solve_failed",
-            False, runtime_seconds=time.perf_counter() - started,
+            method,
+            tuple(x.item() for x in modes),
+            None,
+            "amplitude_solve_failed",
+            False,
+            runtime_seconds=time.perf_counter() - started,
         )
-    status = "ok" if modes[0].item() > modes[1].item() > 0.0 else "nonpositive_or_repeated_modes"
+    status = (
+        "ok"
+        if modes[0].item() > modes[1].item() > 0.0
+        else "nonpositive_or_repeated_modes"
+    )
     return Identification(
         method,
         tuple(float(x.item()) for x in modes),
@@ -233,7 +264,9 @@ def _linear_amplitudes(
     return float(solution[0].item()), float(solution[1].item())
 
 
-def matrix_pencil(observations: torch.Tensor) -> tuple[Identification, dict[str, object]]:
+def matrix_pencil(
+    observations: torch.Tensor,
+) -> tuple[Identification, dict[str, object]]:
     """Apply a rank-two truncated-SVD matrix pencil to shifted Hankel matrices."""
     start = time.perf_counter()
     count = observations.numel()
@@ -264,7 +297,11 @@ def matrix_pencil(observations: torch.Tensor) -> tuple[Identification, dict[str,
     if singular_values.numel() < 2 or singular_values[1].item() == 0.0:
         return (
             Identification(
-                "matrix_pencil", None, None, "rank_below_two", False,
+                "matrix_pencil",
+                None,
+                None,
+                "rank_below_two",
+                False,
                 runtime_seconds=time.perf_counter() - start,
             ),
             diagnostics,
@@ -279,7 +316,11 @@ def matrix_pencil(observations: torch.Tensor) -> tuple[Identification, dict[str,
     ):
         return (
             Identification(
-                "matrix_pencil", None, None, "complex_modes", False,
+                "matrix_pencil",
+                None,
+                None,
+                "complex_modes",
+                False,
                 runtime_seconds=time.perf_counter() - start,
             ),
             diagnostics,
@@ -289,7 +330,11 @@ def matrix_pencil(observations: torch.Tensor) -> tuple[Identification, dict[str,
     amplitudes = _linear_amplitudes(amp_modes, observations, all_observations=True)
     if amplitudes is None:
         result = Identification(
-            "matrix_pencil", modes, None, "amplitude_solve_failed", False,
+            "matrix_pencil",
+            modes,
+            None,
+            "amplitude_solve_failed",
+            False,
             runtime_seconds=time.perf_counter() - start,
         )
     else:
@@ -333,7 +378,9 @@ def _fit_nonlinear(
     initial: np.ndarray,
     lower: np.ndarray,
     upper: np.ndarray,
-    parameter_decoder: Callable[[np.ndarray], tuple[tuple[float, float], tuple[float, float]]],
+    parameter_decoder: Callable[
+        [np.ndarray], tuple[tuple[float, float], tuple[float, float]]
+    ],
 ) -> Identification:
     from scipy.optimize import least_squares
 
@@ -348,7 +395,12 @@ def _fit_nonlinear(
             xtol=OPTIMIZER_TOLERANCE,
             gtol=OPTIMIZER_TOLERANCE,
         )
-    except (ValueError, RuntimeError, np.linalg.LinAlgError, FloatingPointError) as error:
+    except (
+        ValueError,
+        RuntimeError,
+        np.linalg.LinAlgError,
+        FloatingPointError,
+    ) as error:
         return Identification(
             method,
             None,
@@ -412,8 +464,12 @@ def direct_nonlinear_fit(
         math.exp(log_initial_amplitude_bounds[1]),
     )
     initial = np.array(
-        [math.log(amplitude_initial), math.log(amplitude_initial),
-         math.log(lambda_initial), 0.5],
+        [
+            math.log(amplitude_initial),
+            math.log(amplitude_initial),
+            math.log(lambda_initial),
+            0.5,
+        ],
         dtype=np.float64,
     )
     lower = np.array(
@@ -434,9 +490,7 @@ def direct_nonlinear_fit(
         ],
         dtype=np.float64,
     )
-    return _fit_nonlinear(
-        "nonlinear_direct", residual, initial, lower, upper, decode
-    )
+    return _fit_nonlinear("nonlinear_direct", residual, initial, lower, upper, decode)
 
 
 def _nonnegative_linear_projection(
@@ -514,9 +568,7 @@ def signature_nonlinear_fit(observations: torch.Tensor) -> Identification:
     scale = scale if scale > 0.0 else 1.0
     anchors = observations[:2]
     if anchors[0].item() == 0.0:
-        return Identification(
-            "signature_nls", None, None, "zero_s0_anchor", False
-        )
+        return Identification("signature_nls", None, None, "zero_s0_anchor", False)
     anchor_rate = anchors[1].item() / anchors[0].item()
     if anchor_rate <= 0.0:
         return Identification(
@@ -556,7 +608,9 @@ def anchor_derivative_nonlinear_fit(observations: torch.Tensor) -> Identificatio
     """Fit q,t in derivative space using exactly the signature anchor formulas."""
     values = observations.detach().cpu().numpy()
     if values[0] == 0.0:
-        return Identification("anchor_derivative_nls", None, None, "zero_s0_anchor", False)
+        return Identification(
+            "anchor_derivative_nls", None, None, "zero_s0_anchor", False
+        )
     anchor_rate = float(values[1] / values[0])
     if anchor_rate <= 0.0:
         return Identification(
@@ -728,9 +782,10 @@ def _function_metrics(
     truth_derivatives = truth_a * truth_lambda**holdout_orders + truth_b * (
         truth_mu**holdout_orders
     )
-    prediction_derivatives = amplitudes[0] * modes[0] ** holdout_orders + amplitudes[
-        1
-    ] * modes[1] ** holdout_orders
+    prediction_derivatives = (
+        amplitudes[0] * modes[0] ** holdout_orders
+        + amplitudes[1] * modes[1] ** holdout_orders
+    )
     heldout_norm = torch.linalg.vector_norm(truth_derivatives).item()
     heldout_relative = (
         torch.linalg.vector_norm(prediction_derivatives - truth_derivatives).item()
@@ -770,7 +825,9 @@ def _method_rows(
     observation_hash: str,
     hankel_diagnostics: dict[str, object],
 ) -> list[dict[str, object]]:
-    def time_method(function: Callable[[torch.Tensor], Identification]) -> Identification:
+    def time_method(
+        function: Callable[[torch.Tensor], Identification],
+    ) -> Identification:
         start = time.perf_counter()
         fit = function(observations)
         fit.runtime_seconds = time.perf_counter() - start
@@ -814,11 +871,16 @@ def _method_rows(
             q * lambda_rate,
             n_observed,
         )
-        used = 4 if fit.method in (
-            "prony_minimal_explicit",
-            "prony_minimal_linear",
-            "prony_signature_equivalence",
-        ) else n_observed
+        used = (
+            4
+            if fit.method
+            in (
+                "prony_minimal_explicit",
+                "prony_minimal_linear",
+                "prony_signature_equivalence",
+            )
+            else n_observed
+        )
         row: dict[str, object] = {
             "q": q,
             "B_over_A": ratio,
@@ -904,7 +966,10 @@ def run_sweep() -> list[dict[str, object]]:
                                 )
                                 rows.extend(estimate_rows)
                                 completed += 1
-                                if completed % 500 == 0 or completed == configuration_count:
+                                if (
+                                    completed % 500 == 0
+                                    or completed == configuration_count
+                                ):
                                     print(
                                         f"E02 processed {completed}/{configuration_count} "
                                         "observation configurations",
@@ -937,7 +1002,9 @@ def summarize(rows: list[dict[str, object]]) -> list[dict[str, object]]:
     for key, group in grouped.items():
         record: dict[str, object] = dict(zip(keys, key))
         record["configuration_count"] = len(group)
-        record["valid_solution_count"] = sum(bool(row["valid_solution"]) for row in group)
+        record["valid_solution_count"] = sum(
+            bool(row["valid_solution"]) for row in group
+        )
         record["failed_solution_count"] = len(group) - record["valid_solution_count"]
         record["physical_solution_count"] = sum(
             bool(row["physically_valid"]) for row in group
@@ -1071,8 +1138,7 @@ def _write_plots(rows: list[dict[str, object]]) -> None:
         means = []
         for q in Q_VALUES:
             values = [
-                (1.0 - q) ** 2 * ratio * q**n
-                / (1.0 + q * ratio * q**n) ** 2
+                (1.0 - q) ** 2 * ratio * q**n / (1.0 + q * ratio * q**n) ** 2
                 for n in range(30)
             ]
             means.append(_mean(values))
@@ -1099,7 +1165,9 @@ def _write_plots(rows: list[dict[str, object]]) -> None:
         ]
         axis.plot(OBSERVATION_COUNTS, values, marker="o", label=clean_method(method))
     axis.set_yscale("log")
-    axis.set(xlabel="Available derivative observations N", ylabel="Mean method runtime (s)")
+    axis.set(
+        xlabel="Available derivative observations N", ylabel="Mean method runtime (s)"
+    )
     axis.set_title("Runtime versus observation count (clean data)")
     axis.legend(fontsize=7)
     fig.tight_layout()
@@ -1118,15 +1186,16 @@ def _write_plots(rows: list[dict[str, object]]) -> None:
             for n in OBSERVATION_COUNTS
         ]
         budgets = [
-            4.0
-            if method == "prony_minimal_explicit"
-            else float(n)
+            4.0 if method == "prony_minimal_explicit" else float(n)
             for n in OBSERVATION_COUNTS
         ]
         axis.plot(budgets, values, marker="o", label=clean_method(method))
     axis.set_xscale("log")
     axis.set_yscale("log")
-    axis.set(xlabel="Derivative observations actually used", ylabel="Mean relative interpolation error")
+    axis.set(
+        xlabel="Derivative observations actually used",
+        ylabel="Mean relative interpolation error",
+    )
     axis.set_title("Accuracy versus information budget (clean data)")
     axis.legend(fontsize=7)
     fig.tight_layout()
@@ -1225,10 +1294,8 @@ def _write_plots(rows: list[dict[str, object]]) -> None:
             ax.set_yticks(range(len(NOISE_LEVELS)), sigma_labels)
             ax.set(xlabel="q", ylabel="sigma", title=f"{clean_method(method)}: {title}")
             finite_image = image[np.isfinite(image)]
-            if (
-                finite_image.size
-                and float(np.min(finite_image)) < threshold
-                < float(np.max(finite_image))
+            if finite_image.size and float(np.min(finite_image)) < threshold < float(
+                np.max(finite_image)
             ):
                 ax.contour(
                     image,
@@ -1277,8 +1344,7 @@ def write_results(rows: list[dict[str, object]]) -> None:
             "minimum_valid_fraction": FAVORABLE_MIN_VALID_FRACTION,
         },
         "additive_noise_normalization": (
-            "Add sigma*N(0,1) to s_n/s_0, then multiply by s_0; "
-            "reused from E01."
+            "Add sigma*N(0,1) to s_n/s_0, then multiply by s_0; reused from E01."
         ),
         "ground_truth_excluded_from_estimators": True,
     }

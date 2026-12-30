@@ -1,0 +1,125 @@
+{
+  "activation": "repository exact GELU: x * (1 + erf(x / sqrt(2))) / 2",
+  "benchmark": {
+    "batch_size": 1024,
+    "repeats": 20,
+    "sparse_execution": "dense PyTorch ops; sparse costs are theoretical",
+    "torch_cpu_threads": 1,
+    "warmups": 5
+  },
+  "calibration_sizes": [
+    128,
+    512,
+    2048
+  ],
+  "clustered_teacher_perturbation_std": 0.015,
+  "counts": {
+    "case_count": 45,
+    "diagnostic_record_count": 45,
+    "matched_budget_record_count": 3510,
+    "model_option_count": 2745,
+    "paired_comparison_summary_count": 900
+  },
+  "device": "cpu",
+  "dtype": "float64",
+  "experiment": "E05",
+  "figure_files": [
+    "results/figures/e05_error_vs_retained_neurons.png",
+    "results/figures/e05_error_vs_serialized_size.png",
+    "results/figures/e05_error_vs_estimated_arithmetic.png",
+    "results/figures/e05_pareto_frontiers.png",
+    "results/figures/e05_activation_singular_spectra.png",
+    "results/figures/e05_id_vs_ood.png",
+    "results/figures/e05_inference_time_vs_neurons.png"
+  ],
+  "hidden_dim": 24,
+  "independent_omp_keep_counts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "input_dim": 4,
+  "input_distributions": {
+    "calibration_validation_interpolation_test": "Uniform([-1,1]^4)",
+    "ood_test": "Uniform([-2,2]^4)",
+    "test_size": 1024,
+    "validation_size": 512
+  },
+  "matched_cost_quantiles": {
+    "Q25": 0.25,
+    "Q50": 0.5,
+    "Q75": 0.75
+  },
+  "matched_neuron_caps": [
+    6,
+    12,
+    18,
+    24
+  ],
+  "matched_tolerances": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "output_dim": 3,
+  "rank_relative_tolerance": 1e-10,
+  "runtime_environment": {
+    "numpy": "2.5.5",
+    "python": "3.12.3",
+    "torch": "2.13.0+cu126"
+  },
+  "runtime_seconds": 21.196634424006334,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "serialization": {
+    "float64_bytes": 8,
+    "header_bytes": 16,
+    "int32_index_bytes": 4,
+    "selected_size": "minimum of explicitly counted dense and COO sparse encodings"
+  },
+  "target_keep_counts": [
+    6,
+    12,
+    18,
+    24
+  ],
+  "teacher_regimes": [
+    "T1_random",
+    "T2_clustered",
+    "T3_trained"
+  ],
+  "training": {
+    "fixed_sample_size": 2048,
+    "learning_rate": 0.01,
+    "optimizer": "Adam",
+    "steps": 240,
+    "task": "three fixed analytic multivariate outputs; protocol specifies formulas"
+  },
+  "zero_output_relative_tolerance": 1e-12
+}

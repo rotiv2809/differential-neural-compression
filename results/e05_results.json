@@ -1,0 +1,222 @@
+{
+  "activation_rank_difficulty_spearman": [
+    {
+      "activation_effective_rank_vs_m4_50pct_id_error_spearman": 0.38928571428571423,
+      "n_cases": 15,
+      "teacher_regime": "T1_random"
+    },
+    {
+      "activation_effective_rank_vs_m4_50pct_id_error_spearman": 0.8499999999999999,
+      "n_cases": 15,
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "activation_effective_rank_vs_m4_50pct_id_error_spearman": -0.2285714285714285,
+      "n_cases": 15,
+      "teacher_regime": "T3_trained"
+    },
+    {
+      "activation_effective_rank_vs_m4_50pct_id_error_spearman": 0.8057971014492753,
+      "n_cases": 45,
+      "teacher_regime": "all"
+    }
+  ],
+  "case_count": 45,
+  "diagnostic_record_count": 45,
+  "experiment": "E05",
+  "figure_files": [
+    "results/figures/e05_error_vs_retained_neurons.png",
+    "results/figures/e05_error_vs_serialized_size.png",
+    "results/figures/e05_error_vs_estimated_arithmetic.png",
+    "results/figures/e05_pareto_frontiers.png",
+    "results/figures/e05_activation_singular_spectra.png",
+    "results/figures/e05_id_vs_ood.png",
+    "results/figures/e05_inference_time_vs_neurons.png"
+  ],
+  "matched_budget_record_count": 3510,
+  "model_option_count": 2745,
+  "model_summary": [
+    {
+      "candidate_count": 15,
+      "median_id_global_relative_l2": 0.0,
+      "median_inference_microseconds_per_input": 0.1324775382727239,
+      "median_ood_global_relative_l2": 0.0,
+      "median_sparse_serialized_bytes": 1576.0,
+      "method": "M0",
+      "teacher_regime": "T1_random"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.016359943835978837,
+      "median_inference_microseconds_per_input": 0.1065898445062885,
+      "median_ood_global_relative_l2": 0.0647665947522548,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M1",
+      "teacher_regime": "T1_random"
+    },
+    {
+      "candidate_count": 360,
+      "median_id_global_relative_l2": 0.02706875184165326,
+      "median_inference_microseconds_per_input": 0.2037719823988482,
+      "median_ood_global_relative_l2": 0.10611938681155286,
+      "median_sparse_serialized_bytes": 2140.0,
+      "method": "M2",
+      "teacher_regime": "T1_random"
+    },
+    {
+      "candidate_count": 360,
+      "median_id_global_relative_l2": 0.027068751841653263,
+      "median_inference_microseconds_per_input": 0.12952759931295077,
+      "median_ood_global_relative_l2": 0.10611938681155286,
+      "median_sparse_serialized_bytes": 1412.0,
+      "method": "M3",
+      "teacher_regime": "T1_random"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.017548194964185672,
+      "median_inference_microseconds_per_input": 0.10553760887432873,
+      "median_ood_global_relative_l2": 0.0682741046425181,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M4",
+      "teacher_regime": "T1_random"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.029670600653091204,
+      "median_inference_microseconds_per_input": 0.10672388128796229,
+      "median_ood_global_relative_l2": 0.09490336943040685,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M5",
+      "teacher_regime": "T1_random"
+    },
+    {
+      "candidate_count": 15,
+      "median_id_global_relative_l2": 0.0,
+      "median_inference_microseconds_per_input": 0.13220898154031602,
+      "median_ood_global_relative_l2": 0.0,
+      "median_sparse_serialized_bytes": 1576.0,
+      "method": "M0",
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.007173221917362022,
+      "median_inference_microseconds_per_input": 0.10809423400814921,
+      "median_ood_global_relative_l2": 0.03841187557006114,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M1",
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "candidate_count": 360,
+      "median_id_global_relative_l2": 0.0018809392953359916,
+      "median_inference_microseconds_per_input": 0.20402881517611604,
+      "median_ood_global_relative_l2": 0.008469800063277928,
+      "median_sparse_serialized_bytes": 2140.0,
+      "method": "M2",
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "candidate_count": 360,
+      "median_id_global_relative_l2": 0.0018809392953359914,
+      "median_inference_microseconds_per_input": 0.11726147874924209,
+      "median_ood_global_relative_l2": 0.008469800063277928,
+      "median_sparse_serialized_bytes": 1336.0,
+      "method": "M3",
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.0011372612128430358,
+      "median_inference_microseconds_per_input": 0.10652124160515086,
+      "median_ood_global_relative_l2": 0.005275977535870901,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M4",
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.008407444213048558,
+      "median_inference_microseconds_per_input": 0.10780053116832278,
+      "median_ood_global_relative_l2": 0.02609584481665148,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M5",
+      "teacher_regime": "T2_clustered"
+    },
+    {
+      "candidate_count": 15,
+      "median_id_global_relative_l2": 0.0,
+      "median_inference_microseconds_per_input": 0.13135742449321697,
+      "median_ood_global_relative_l2": 0.0,
+      "median_sparse_serialized_bytes": 1576.0,
+      "method": "M0",
+      "teacher_regime": "T3_trained"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.03031176794350538,
+      "median_inference_microseconds_per_input": 0.10745043965698642,
+      "median_ood_global_relative_l2": 0.08446549084837612,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M1",
+      "teacher_regime": "T3_trained"
+    },
+    {
+      "candidate_count": 360,
+      "median_id_global_relative_l2": 0.023798933307346483,
+      "median_inference_microseconds_per_input": 0.20722850990750885,
+      "median_ood_global_relative_l2": 0.08549698724395824,
+      "median_sparse_serialized_bytes": 2140.0,
+      "method": "M2",
+      "teacher_regime": "T3_trained"
+    },
+    {
+      "candidate_count": 360,
+      "median_id_global_relative_l2": 0.023798933307346483,
+      "median_inference_microseconds_per_input": 0.1255214812090344,
+      "median_ood_global_relative_l2": 0.08549698724395824,
+      "median_sparse_serialized_bytes": 1384.0,
+      "method": "M3",
+      "teacher_regime": "T3_trained"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.02367332960434644,
+      "median_inference_microseconds_per_input": 0.10674365569229849,
+      "median_ood_global_relative_l2": 0.08509112165645044,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M4",
+      "teacher_regime": "T3_trained"
+    },
+    {
+      "candidate_count": 60,
+      "median_id_global_relative_l2": 0.0245027737348312,
+      "median_inference_microseconds_per_input": 0.1074335997941489,
+      "median_ood_global_relative_l2": 0.07778196765004919,
+      "median_sparse_serialized_bytes": 1360.0,
+      "method": "M5",
+      "teacher_regime": "T3_trained"
+    }
+  ],
+  "paired_comparison_summary_count": 900,
+  "runtime_seconds": 21.196634424006334,
+  "teacher_count": 15,
+  "teacher_training_mse": {
+    "T1_random_seed0": null,
+    "T1_random_seed1": null,
+    "T1_random_seed2": null,
+    "T1_random_seed3": null,
+    "T1_random_seed4": null,
+    "T2_clustered_seed0": null,
+    "T2_clustered_seed1": null,
+    "T2_clustered_seed2": null,
+    "T2_clustered_seed3": null,
+    "T2_clustered_seed4": null,
+    "T3_trained_seed0": 0.0013955253404137437,
+    "T3_trained_seed1": 0.0013616904133441276,
+    "T3_trained_seed2": 0.0014529343818426438,
+    "T3_trained_seed3": 0.0013977888278921373,
+    "T3_trained_seed4": 0.0012746478957013092
+  }
+}
