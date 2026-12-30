@@ -1,0 +1,73 @@
+{
+  "experiment": "E02",
+  "dtype": "torch.float64",
+  "q_values": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9,
+    0.99,
+    0.999
+  ],
+  "B_over_A_values": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "lambda_values": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "observation_counts": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "noise_levels": [
+    0.0,
+    1e-08,
+    1e-06,
+    0.0001,
+    0.01
+  ],
+  "noise_models": [
+    "multiplicative_relative",
+    "additive_normalized_by_s0"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "methods": [
+    "prony_minimal_explicit",
+    "prony_minimal_linear",
+    "prony_overdetermined",
+    "matrix_pencil",
+    "nonlinear_direct",
+    "nonlinear_variable_projection",
+    "signature_nls",
+    "anchor_derivative_nls",
+    "prony_signature_equivalence"
+  ],
+  "configuration_count": 12600,
+  "result_row_count": 113400,
+  "optimizer_max_function_evaluations": 80,
+  "optimizer_tolerances": {
+    "ftol": 1e-09,
+    "xtol": 1e-09,
+    "gtol": 1e-09
+  },
+  "favorable_thresholds": {
+    "relative_interpolation_error": 0.01,
+    "relative_mode_error": 0.1,
+    "minimum_valid_fraction": 0.8
+  },
+  "additive_noise_normalization": "Add sigma*N(0,1) to s_n/s_0, then multiply by s_0; reused from E01.",
+  "ground_truth_excluded_from_estimators": true
+}

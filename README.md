@@ -1,6 +1,6 @@
 # Differential Neural Compression
 
-**A reproducible investigation of derivative-aware neural network compression, numerical reconstruction and CPU/GPU performance.**
+**A reproducible investigation of differential signatures, shared functional reconstruction, numerical limitations, and derivative-aware neural compression.**
 
 This repository is both a scientific research record and a reference implementation developed to understand what local derivative information can (and cannot) contribute to neural compression. It is not a claim of a novel or state-of-the-art compression method.
 
@@ -23,22 +23,18 @@ Secondary questions:
 - Which benefits survive matched regularization, optimizer settings and compute?
 - Which operations are worth optimizing at the CPU/GPU kernel level?
 
-## Development progress
+## Current scientific status: E01 and E02
 
-The project begins with a repository scaffold. The environment is reported as configured by the author; dependency and GPU checks still need to be recorded. Algorithm modules are intentionally incomplete.
+The completed E01 and E02 experiments are controlled scalar-model studies;
+they do not benchmark neural-network compression, CUDA performance, or GPT-2.
 
-| Milestone | Status |
+| Experiment | Verdict |
 | --- | --- |
-| 1. Environment and repository | Setup reported; smoke-test evidence pending |
-| 2. Analytic activation derivatives | Next |
-| 3. Automatic differentiation and tests | Planned |
-| 4. Scalar signatures and reconstruction | Planned |
-| 5. Small MLP compression | Planned |
-| 6. 0-Jet and derivative-aware recovery | Planned |
-| 7. CPU/GPU profiling | Planned |
-| 8. CUDA kernel and numerical parity | Planned |
-| 9. GPT-2 controlled reproduction | Planned |
-| 10. Scientific report and release | Planned |
+| [E01: analytical signatures and numerical stability](experiments/synthetic/e01_scientific_analysis.md) | Analytical identities and nonsingular finite-jet reconstruction agree with the controls. Signal loss and ill-conditioning near coincident modes are confirmed. No signature-based reconstruction advantage was tested or established. |
+| [E02: spectral versus signature identification](experiments/synthetic/e02_scientific_analysis.md) | Some noisy regimes favor signature NLS on selected metrics, but matched anchor-based derivative fitting is stronger in aggregate and classical spectral methods are faster. No consistent signature advantage is established. |
+| E03 | Not started. |
+
+The original [E01 report](experiments/synthetic/e01_report.md), [E02 report](experiments/synthetic/e02_report.md), [E02 diagnostic audit](experiments/synthetic/e02_audit_report.md), raw tables, metadata and figures remain the execution records. See the [consolidated results and limitations](docs/05_results_and_limitations.md) for what is and is not supported.
 
 ## Repository map
 
@@ -72,6 +68,11 @@ Define the hypothesis and success criterion; implement the reference version; te
 ## Historical evidence and limitations
 
 Previous AI-assisted exploratory reports suggest that the regularized value-only baseline explained much of the apparent Jet-Dense advantage. First-order derivatives showed modest benefits at some tested boundary layers, while orders two and three did not show consistent incremental gains after controls. These findings remain historical, unverified in this repository, and motivate the reproduction rather than establish novelty.
+
+E01/E02 analyses and experiment implementations were AI-assisted. Their
+scientific claims are scoped to the supplied reports, metadata and stored
+results; this evidence does not establish compression superiority or scientific
+novelty. See [authorship and provenance](docs/provenance.md).
 
 ## Authorship and citation
 

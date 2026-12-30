@@ -40,10 +40,6 @@ The version of the installed CUDA toolkit and the CUDA runtime shipped with a Py
 
 Store deliberately curated small tables/figures in Git; keep large checkpoints, datasets, local credentials and full execution logs outside it. Give checksums or revision identifiers where permitted.
 
-## Smoke reproduction deliverable
-
-Once Milestones 2–6 are implemented, create the minimal CPU example and a GPU comparison. Link the exact invocation and expected tolerance here. At present, only the import smoke test is implemented.
-
 ## Test discipline
 
 Start with known analytic controls; compare reference/autograd implementations and numerical tolerances; add edge cases, shape, dtype and device coverage. Use appropriate finite-difference step sizes and monitor cancellation. Optimize after correctness is established.
@@ -60,4 +56,22 @@ python experiments/synthetic/e01_analytical_signatures.py
 It uses deterministic seeds 0 through 4 and CPU `torch.float64`. The sweep
 table, metadata and generated figures are stored in the repository's `results/`
 tree; protocol, interpretation and limitations are documented in
-`experiments/synthetic/e01_report.md`.
+the [E01 technical report](../experiments/synthetic/e01_report.md) and
+[scientific analysis](../experiments/synthetic/e01_scientific_analysis.md).
+
+## E02 spectral identification and diagnostic audit
+
+From the repository root, run:
+
+```bash
+python -m pytest -q tests/test_e02_spectral_identification.py
+python -m experiments.synthetic.e02_spectral_identification
+python -m experiments.synthetic.e02_diagnostic_audit
+```
+
+The method results, audit tables, metadata and figures are stored under
+`results/`. The [E02 technical report](../experiments/synthetic/e02_report.md),
+[diagnostic audit](../experiments/synthetic/e02_audit_report.md), and
+[scientific analysis](../experiments/synthetic/e02_scientific_analysis.md)
+retain the fixed protocol, numerical findings and limitations. These CPU
+scalar experiments do not constitute a GPU or neural-compression reproduction.

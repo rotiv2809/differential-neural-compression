@@ -1,0 +1,34 @@
+{
+  "experiment": "E02 diagnostic audit",
+  "baseline_file_untouched": "results/tables/e02_results.csv",
+  "baseline_rows": 113400,
+  "quantile_summary_rows": 360,
+  "outlier_rows_above_threshold": 338,
+  "outlier_threshold": 1e+100,
+  "outlier_counts_by_metric": {
+    "extrapolation_absolute_rmse": 25,
+    "extrapolation_relative_l2_error": 25,
+    "extrapolation_max_absolute_error": 118,
+    "interpolation_max_absolute_error": 80,
+    "interpolation_absolute_rmse": 46,
+    "interpolation_relative_l2_error": 30,
+    "heldout_derivative_relative_l2_error": 14
+  },
+  "scaling_configurations": 12600,
+  "scaling_method_rows": 63000,
+  "scaling_methods": [
+    "prony_minimal_explicit",
+    "prony_overdetermined",
+    "matrix_pencil",
+    "nonlinear_direct",
+    "nonlinear_variable_projection"
+  ],
+  "scaling_transform": "s_scaled = s / max(abs(s)); restore fitted A,B by that same factor.",
+  "shared_phase_color_scale": {
+    "norm": "LogNorm",
+    "vmin": 1e-12,
+    "vmax": 100.0,
+    "over_color": "red; retains and visibly saturates values above vmax"
+  },
+  "functional_accuracy_threshold": 0.01
+}
